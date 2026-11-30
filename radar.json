@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-11-30T02:18:06.213777+00:00",
+  "atualizado_em": "2026-11-30T21:45:06.810857+00:00",
   "noticias": [
     {
-      "titulo": "Lacunas em radares desafiam monitoramento dos efeitos do El Niño",
+      "titulo": "Seca pressiona pecuária e provoca movimentação de bovinos para fora de Roraima",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "PORTAL AMAZÔNIA",
+      "fonte": "FOLHA BV",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-11-29T21:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1NkJ1MHRWOEZlQlRZZGE2TTN4ekh0Nmhfb2FqajJGdFl3SjNkVWNtc19ITUN1NHRFSTV2ZVBGdU5vVTJqUnpKRUVPLURkckhkWkJqT0R5UjN2ZU9LVU9hWC1LNFloaXlqeUw4c2NEVGIxQ01Mb1gwVjdYQTM?oc=5"
+      "publicadoEm": "2026-11-30T10:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTFFYml4bW5zajdBUnNseDZWX0tkbWlXVnRFR2loUFc1Tlp0a1dRYU11bEFrOGJuN1FHWVlwSXFCd21fMnhEZkM4WTNHRmxHZWtqMEpJSlo4UHc3RVB1SHlzbjBCVUhZMHdsdE1ZclpWRmloT2F6aENXeEFlYXRuc2dGTDFFQ0Z3WTFjVU1YdXBaOUhHX3lOaENXbXNjNHNKakJMVEJ0NVhwSExJR3hPRHRKNA?oc=5"
     },
     {
-      "titulo": "El Niño: mais de 1,2 milhão de pessoas são afetadas pela seca em SE; cidades já têm racionamento de água",
+      "titulo": "Jovens do Pará criam aplicativo com IA para ajudar escolas a enfrentar o Super El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "G1",
+      "fonte": "EXAME",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-11-28T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWWh0MF82b3dqUE5wU0NOYmVSYU9DdXdjX2hxV0tpMjBBeC1LUG5FYzVOUXM3eW45LUxsdGpzc2VGb1NoSm1YUUo1UWJocUxwTHFwVTZXTTNqVmdweG42eWdmbFdUQ29CMGM5UF8yTjZTNTRHSWlFWmZRdFdkTEEybVZMM3F5Z0RrV2ZfRkIwMG1tdzBua1JhZ1FuMDNOYzNVbmpMSFFoeTBkdXo0WW1xQmZNTVRncHU0YzhuNlEwU0V4ejhQdkJ5cEczQlpXcE50a2xaS1IySkZWZWhxckc5M3lkMS10aWRyVlZKdC1sQdIB_gFBVV95cUxQOTJlSlc3ek5NS0ZMTk01cXozWFh3d1lscXhydmZUTUVZNFFEWHY1dTl6b1V2a1A2M0R4S0hCM2psR2RtdXRyc3RPR0NucXNGaEJkb21PblJVQTFudkx3TkFXQVpxQXMxUk1INk1GcTk5eDA5ZzJKUUpwU2t4WUxrYUhJY2ZKTWd2bm5zOTUtaEdFMnFRRDBWaVlwRV9ENmZPYW5SZVY3bzlTWHdmaV9Hek9MUHZFUTZ3TF9zMGVEZDVXaENOX3hYS3Y0aHB5R05DWlZVMlZ3UkRJNUg3X3hueExlNDAySUZBbjNFaklBTlJaSG52T3U4Y1B4Y2dxQQ?oc=5"
+      "publicadoEm": "2026-11-29T13:03:23+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2NrbTNoY3hOZUFZSmIzSXpHaE8zZVF1RzkyUTFXZmFPWHo0Ny1vY3hVb1RaQWtMVkJUellIbHM1ZVd0UU0zVzB2MklnTXRkbEFrUjlQUFpuZHNyNmp3MEtwSS1RZ0JkWnRDc3N2N0poYWJPZjQ5UlBkV1JLcWhEbFl0ckpIZkxPYURtNXZ0UE85djJ3RmlEVHFSNzlId19TZElabm1WZVBYRy1nMkE?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SAPEZAL",
-    "uf": "MT",
-    "valor": 100,
+    "cidade": "CRISTALINA",
+    "uf": "GO",
+    "valor": 27,
     "seta": "↓",
-    "status": "ALERTA CHUVA"
+    "status": "SOJA · MILHO"
   }
 }
