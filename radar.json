@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-11-30T21:45:06.810857+00:00",
+  "atualizado_em": "2026-12-02T06:15:39.067958+00:00",
   "noticias": [
     {
-      "titulo": "Seca pressiona pecuária e provoca movimentação de bovinos para fora de Roraima",
+      "titulo": "El Niño ameaça o crescimento da cana e aumenta custos da pecuária em Pernambuco",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "FOLHA BV",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-11-30T10:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTFFYml4bW5zajdBUnNseDZWX0tkbWlXVnRFR2loUFc1Tlp0a1dRYU11bEFrOGJuN1FHWVlwSXFCd21fMnhEZkM4WTNHRmxHZWtqMEpJSlo4UHc3RVB1SHlzbjBCVUhZMHdsdE1ZclpWRmloT2F6aENXeEFlYXRuc2dGTDFFQ0Z3WTFjVU1YdXBaOUhHX3lOaENXbXNjNHNKakJMVEJ0NVhwSExJR3hPRHRKNA?oc=5"
+      "fonte": "MOVIMENTO ECONÔMICO",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-01T07:42:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOTNqWEowd25QaXg5b2F6VVlmYjliZkoxYUExZVdiRE1EQU5SbFQwMEZFSy1wcmp0dUJKWFpPWHRVZ25raUwxaTZ4aFJXSE1TLTZtUXRyMzA0U012UkVzbW1tM0U5TGM5VGdKWER0WUhNNlBod19jOUQxbFlfODE1NDgxSEVjcG9ydlU4eVdZbWd1LTB1S01iT2R5R2xTYS1zZ0lxRV9GMXVMMUQ2UVdsTF9zXzgzSE4wTGdNOUpDV3hzWnV1YkxjSDBqSVRWTEo3ajBJ?oc=5"
     },
     {
-      "titulo": "Jovens do Pará criam aplicativo com IA para ajudar escolas a enfrentar o Super El Niño",
+      "titulo": "Impacto do fenômeno El Niño nesta semana no mundo",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "EXAME",
+      "fonte": "FOLHA PE",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-11-29T13:03:23+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2NrbTNoY3hOZUFZSmIzSXpHaE8zZVF1RzkyUTFXZmFPWHo0Ny1vY3hVb1RaQWtMVkJUellIbHM1ZVd0UU0zVzB2MklnTXRkbEFrUjlQUFpuZHNyNmp3MEtwSS1RZ0JkWnRDc3N2N0poYWJPZjQ5UlBkV1JLcWhEbFl0ckpIZkxPYURtNXZ0UE85djJ3RmlEVHFSNzlId19TZElabm1WZVBYRy1nMkE?oc=5"
+      "publicadoEm": "2026-12-01T10:14:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2hmWHZlTHNqRzJLbjBEbC1mRXNJRTNmc2J4bEpjT3JmNmYxZ25HU1YtendUNGQ4WG1rdVhXeEFjdTRvX2JpaGJ3MVFyVUZuNjJlcG5HRlZLYzEtclg2UWtlNlBCRm1NaEhzeW5LUFVSMlk2UnN5bGliNXB0dXJqbjNSeFJLRVhmNnM1M1g5RGN0dFVwb202bNIBnAFBVV95cUxPLWtYM3ZXVlJkWXJiOUlDc3JLSU1TNmR3QWRPWi00dW1MdHNSUUI1anFKSlJYWk5fbHR1ODBNdzNwTGE1dm4zSUNWYWhzSk1IU21WR3RRbW5sQ1hsNkotQlR5eXlER0toeEhXbkF5bDJlVXR2a0lhenZ2MGdSZERBaDNGM0xZTnpYbWpienZ4Y3hobm15ZXBfM01VRVk?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "CRISTALINA",
-    "uf": "GO",
-    "valor": 27,
+    "cidade": "BALSAS",
+    "uf": "MA",
+    "valor": 53,
     "seta": "↓",
-    "status": "SOJA · MILHO"
+    "status": "SOJA"
   }
 }
