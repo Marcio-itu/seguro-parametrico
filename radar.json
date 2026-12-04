@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-04T08:41:58.827902+00:00",
+  "atualizado_em": "2026-12-04T17:30:53.470765+00:00",
   "noticias": [
     {
-      "titulo": "Temporais causam alagamentos no RJ, que ainda pode ter chuva forte nesta quinta",
+      "titulo": "El Niño pode reduzir PIB do Brasil em até 1,1%, com maior impacto nas lavouras",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "VEJA",
+      "fonte": "PORTAL DO AGRONEGÓCIO",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-03T12:13:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2NEcWdXaERGTV9WQnRmcE9FWjlTUG5QUWZQc3c3Vkc1cjZ0UkprRlFfTlI5Z2hyU0hINk9lUzFjYXdMTlJfZm5QbmRQUjg3cmRNU3lSazhrbTMzZFdBbGd4MVc3U0JwcEdGdjMwZk5NMFo3WVZMTnlvQXpXRmVJc25rcVhKb3BvdjJ6MDk0dTRPbmRTUWk1QzU4Mmo0cDRTeU1EODhkZzVMdnI0NF9ocDIyUUNMbkpNRnc?oc=5"
+      "publicadoEm": "2026-12-03T14:25:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb1BLcW90eUF2MDg1QlA2eTd5aEVETzFXRnhZaUxiLU9KSjRkYmhOM01zb29CM01DQ2pGQmpqQnZvVndBbFZLUFNxUFE0cG15RFNHX3FOYWpNa2oxT2R4MXgtTWFFeVFrMUFNZVlWS0NGU01aNmc3QmF3VE9lWEhhRkRJNG8xX0F4VW1TcF9tQXJmVjhhV3ZhcXhRZXZhcXdrYW1iNVFzenFmMVJJX29HS29LeHRYUVh5TXdNdHNJd1JIZlFtNF9FVVVfVjctRzZPdENpWGNXNVRzbDg?oc=5"
     },
     {
-      "titulo": "El Niño pode provocar redução de 17,5% na safra de cana-de-açúcar em Pernambuco",
+      "titulo": "El Niño recorde pode durar até maio com enchentes e seca extrema",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "RÁDIO CIDADE 99.7 FM",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-03T23:02:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWVlRcFUtWTdjT1pBQm9NbVdQVDBJTnhvV1NoOWhHSUQ1Qm5ybDc3aEk1cDd2aEJ1Y08zRHQ3eXJHMExNVEJ1RjJvM3RXWi1mUnpPSnZ0bXRjaUNhUTR4WjAxSlFXczlubHN2UnE2LWZlUzVRc2RaRXcxNFRkNE5ucHUzVGtNWlZCa1MxbkppdXQ3V2hER1lYMFJQZEprdFRwZmM4WE5R?oc=5"
+      "fonte": "#COLABORA - JORNALISMO SUSTENTÁVEL",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-03T16:14:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGF2YUNTdlBRQzBaRmpINXRpMHVsZldxY2pUSTJEczVYOFVIbDNPVndkX3FiRmZJNUxGcEpKc0YzeG9WZG56dWlHbHl6eWFrUFQwTkdtQnVLTUVCMi1YR2N6dFA2Nlc1c21lZFBray01VDVWNmRGSEx4MXFIRVMzVHNhXzI2YTNxR3ZPY0NIYWF2Q0xlZERFaDh0WVdhMjNRY3N6eQ?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "BALSAS",
-    "uf": "MA",
-    "valor": 78,
-    "seta": "↑",
-    "status": "ALERTA CHUVA"
+    "cidade": "SORRISO",
+    "uf": "MT",
+    "valor": 59,
+    "seta": "↓",
+    "status": "SOJA · MILHO"
   }
 }
