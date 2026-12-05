@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-04T17:30:53.470765+00:00",
+  "atualizado_em": "2026-12-05T02:42:38.162914+00:00",
   "noticias": [
     {
-      "titulo": "El Niño pode reduzir PIB do Brasil em até 1,1%, com maior impacto nas lavouras",
+      "titulo": "Mudança no clima faz El Niño recorde seis vezes mais provável, aponta estudo",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "PORTAL DO AGRONEGÓCIO",
+      "fonte": "METSUL METEOROLOGIA",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-03T14:25:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb1BLcW90eUF2MDg1QlA2eTd5aEVETzFXRnhZaUxiLU9KSjRkYmhOM01zb29CM01DQ2pGQmpqQnZvVndBbFZLUFNxUFE0cG15RFNHX3FOYWpNa2oxT2R4MXgtTWFFeVFrMUFNZVlWS0NGU01aNmc3QmF3VE9lWEhhRkRJNG8xX0F4VW1TcF9tQXJmVjhhV3ZhcXhRZXZhcXdrYW1iNVFzenFmMVJJX29HS29LeHRYUVh5TXdNdHNJd1JIZlFtNF9FVVVfVjctRzZPdENpWGNXNVRzbDg?oc=5"
+      "publicadoEm": "2026-12-03T10:32:36+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BMDlMMldGMmtreXJSM05vdW04S2gxQUlCMHRfNVg2UUt5UTBNY2lLTW5fLWJORkFrbG5mQm1zaFA4NUpGdEk4dlZXWjFVeWVWYzZjZFBQN3hfVHRSTnlTT2dWNUJ3OFZnMWc?oc=5"
     },
     {
-      "titulo": "El Niño recorde pode durar até maio com enchentes e seca extrema",
+      "titulo": "El Niño pode reduzir PIB do país em até 1,1%, aponta estudo da Firjan",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "#COLABORA - JORNALISMO SUSTENTÁVEL",
+      "fonte": "AGÊNCIA BRASIL",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-03T16:14:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGF2YUNTdlBRQzBaRmpINXRpMHVsZldxY2pUSTJEczVYOFVIbDNPVndkX3FiRmZJNUxGcEpKc0YzeG9WZG56dWlHbHl6eWFrUFQwTkdtQnVLTUVCMi1YR2N6dFA2Nlc1c21lZFBray01VDVWNmRGSEx4MXFIRVMzVHNhXzI2YTNxR3ZPY0NIYWF2Q0xlZERFaDh0WVdhMjNRY3N6eQ?oc=5"
+      "publicadoEm": "2026-12-03T01:20:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTVIzWW1DMjBnY0FONkowcTBKeV91NFkwX2hNZ2tQS2dvcnhSUnpNLTVXc3hDdlhoRlhoQTJTeG5vVFA0MHM3dDhWaVFnUFN5TUJ4MDRmRUVMLXhOLTRrbUxURU94WlhicHJDN3owc3JuQm4tNDdsU09wM3NJYmNsUUMzTzRxZ0xBNjVESkV5ZURqRng3a3RMRS1Cb2J4TmNhQ3VFYndacENyWVBRb3BkWG9fT1BPeVM0QUNDT0pyaV9yRGpKVDlIZGtQbmJxcmdmWVdBX19kc25LNVox?oc=5"
     }
   ],
   "chuva": {
     "cidade": "SORRISO",
     "uf": "MT",
     "valor": 59,
-    "seta": "↓",
+    "seta": "↑",
     "status": "SOJA · MILHO"
   }
 }
