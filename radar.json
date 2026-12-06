@@ -1,26 +1,26 @@
 {
-  "atualizado_em": "2026-12-05T17:35:06.489541+00:00",
+  "atualizado_em": "2026-12-06T01:57:46.325971+00:00",
   "noticias": [
     {
-      "titulo": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU",
+      "titulo": "Estimativa aponta que El Niño pode reduzir PIB de MT em 6,4%",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "BBC",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-03T16:21:12+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wN2FBRFRtVnI4ZVFxbnh3cm9RREhTdG0xdnBFb0tJbTNtYl9tMWJjTGtaNHpUR1NfMF9UWTRyakE3U2Y5WkwyRUEtaFY4LVJ1YV9NeWw4ZXpvdDBqeW5peU1fUdIBaEFVX3lxTE9icTU3QVpITnZ1U2VoTG43Q2wwMlF4RU41SVBlMURacFYyNkhJMkwzQk5FMjJVbHpHR1NvZmI2dURrNFJkUVZJSkNnYzI2QnBGRHI0eWlackNsanVNX1o3TlJKekwzeVhO?oc=5"
+      "fonte": "ISSO É NOTÍCIA",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-05T12:39:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDF5OWVTWFp3LUVtZXFIOEpOMzd5MnN5WXFLMW82c1pja0loMUpZbkpFamdBazBXZWNXSTJEeDdLOEQ4VFhWRm1SSWM3S2tCSTVtdVNKZ3dueVJVbVplMGoxV1ZHcWRSVVdBNl9rbDRUUDAxMXhxMWV6WlF3NUhfOGFNLU93UUJmQXk5OHg0OG1qU0tWN004cFFyYXJYRkFFcldEVkVScGFwaHc?oc=5"
     },
     {
-      "titulo": "El Niño em curso é o mais intenso já registrado e terá pico até janeiro, alerta ONU",
+      "titulo": "El Niño coloca tecnologias climáticas no radar dos investidores do agro | SEGS Portal Nacional de...",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "RFI",
+      "fonte": "SEGS PORTAL NACIONAL",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-03T10:18:44+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVXdRU1ZWSFh6Z2R0Mmc1LUstVk5uZTBLaVpRaG9UUm82UnFSVGV4ay14b24tUDVCN3hqOUFCc00tZ2kxX2dZaHh0NUdMcXU0aG9DWm9xSldzeVQ2UjF3ZWNwUzZ1dTB2MGthYzZueldXdlpRUVk2Vzg4czVTUVNQZlpFU0RXUEFzNUU4Yzh5cHVoSFcwQzhXMF9KZnkxOUFnbVM5bEk0UkU1Rzk5NFQ5U0RKS2d5N2lKVTFobUNrY3A5MDVvY2NFcHozNFlhTWFCS2xicHNDREdncWdPeFdISFRBUXpuY3c?oc=5"
+      "publicadoEm": "2026-12-03T21:25:17+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmt2bWZMOWRjek9IbXFxck1UOVN0endMcEUzQS1vTVdQTlpIOUhNaFZHV2ZLd25wcEh3RU80LWRWQjh4UEF0THZzR3RyWmtuZ3hmSjVULWVpQnhxV200Yk50QUZBVHVfUVgzWWpybUQ0S2c3QVFCN1plTGQ3Tm9SVHBqRkQ4eWVqeXR2LWVpX0xheGxlUU5MWmR2U2dtMzNndkVhMk5hUUl4Q1lVUUHSAbMBQVVfeXFMUFFyanM5N3BacUlXazVEVXFWcUxxYkRZUGpFSzVVQVBJb0dHRTNTM0tpancwNS0xY0xpVUl5YUR0SUs1dGZCYW5QdjNjTU5xdEIzNHNDdE5za2NsOGpJX3dFNy1ITGUxYkdxdUxmLWlvaVBEY084WFJhZGJwYUFjZDhrZVMyVzJObkFGYWw5SmFYblhjMFZoWk5ha1RpUUFJTmRuNVhvejRxZHhtdjhXcHJoYUU?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "BALSAS",
-    "uf": "MA",
+    "cidade": "SAPEZAL",
+    "uf": "MT",
     "valor": 100,
     "seta": "↓",
     "status": "ALERTA CHUVA"
