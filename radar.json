@@ -1,27 +1,27 @@
 {
-  "atualizado_em": "2026-12-06T01:57:46.325971+00:00",
+  "atualizado_em": "2026-12-06T17:31:19.066716+00:00",
   "noticias": [
     {
-      "titulo": "Estimativa aponta que El Niño pode reduzir PIB de MT em 6,4%",
+      "titulo": "A conta do El Niño chegou ao campo",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "ISSO É NOTÍCIA",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-05T12:39:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDF5OWVTWFp3LUVtZXFIOEpOMzd5MnN5WXFLMW82c1pja0loMUpZbkpFamdBazBXZWNXSTJEeDdLOEQ4VFhWRm1SSWM3S2tCSTVtdVNKZ3dueVJVbVplMGoxV1ZHcWRSVVdBNl9rbDRUUDAxMXhxMWV6WlF3NUhfOGFNLU93UUJmQXk5OHg0OG1qU0tWN004cFFyYXJYRkFFcldEVkVScGFwaHc?oc=5"
+      "fonte": "A HORA DO SUL",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-05T10:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElCa0lSZTIxWHhzcUJmYnRoQzQtVHh0d2VpYjEzY0tKQ2RteHhoZUFrc1ZNRV9VTFBCOWliRGdtSnV2V290MktMYnB6T0pxVEUxY0FLaXlvdnRhbkFkdDUtTzdyX0ctNFd0QUNJYVhtcTBzM0Rwc3Exc0FRNTRmZ3RCQ0JfU3JFckE?oc=5"
     },
     {
-      "titulo": "El Niño coloca tecnologias climáticas no radar dos investidores do agro | SEGS Portal Nacional de...",
+      "titulo": "El Niño provocou prejuízo de R$ 26,7 bilhões ao agro de MG desde 2015",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SEGS PORTAL NACIONAL",
+      "fonte": "METRÓPOLES",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-03T21:25:17+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmt2bWZMOWRjek9IbXFxck1UOVN0endMcEUzQS1vTVdQTlpIOUhNaFZHV2ZLd25wcEh3RU80LWRWQjh4UEF0THZzR3RyWmtuZ3hmSjVULWVpQnhxV200Yk50QUZBVHVfUVgzWWpybUQ0S2c3QVFCN1plTGQ3Tm9SVHBqRkQ4eWVqeXR2LWVpX0xheGxlUU5MWmR2U2dtMzNndkVhMk5hUUl4Q1lVUUHSAbMBQVVfeXFMUFFyanM5N3BacUlXazVEVXFWcUxxYkRZUGpFSzVVQVBJb0dHRTNTM0tpancwNS0xY0xpVUl5YUR0SUs1dGZCYW5QdjNjTU5xdEIzNHNDdE5za2NsOGpJX3dFNy1ITGUxYkdxdUxmLWlvaVBEY084WFJhZGJwYUFjZDhrZVMyVzJObkFGYWw5SmFYblhjMFZoWk5ha1RpUUFJTmRuNVhvejRxZHhtdjhXcHJoYUU?oc=5"
+      "publicadoEm": "2026-12-05T05:03:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWpkVjVUUmVMVlhFM0EwYVJIMVktYlE3U05JY0dNWlk2cmVnSXZ2N1R6aUdYamJscm9OWllwWDZqX3RqaDBrbi1CdVJiZXRIYXNNZEMzcm1rRmJkSGR2eGFYUFVlVkFIR1kwRThFbE5rNmEtdVJZN09TWVEtY085amdFNUVLY25ucU5Qdk5nTl9NTV9UX0N6cENYTGc1eEtYSGtmYlg0a0lNazQ?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SAPEZAL",
-    "uf": "MT",
-    "valor": 100,
+    "cidade": "PALOTINA",
+    "uf": "PR",
+    "valor": 96,
     "seta": "↓",
     "status": "ALERTA CHUVA"
   }
