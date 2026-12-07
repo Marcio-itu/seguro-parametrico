@@ -1,14 +1,6 @@
 {
-  "atualizado_em": "2026-12-06T17:31:19.066716+00:00",
+  "atualizado_em": "2026-12-07T02:09:02.070130+00:00",
   "noticias": [
-    {
-      "titulo": "A conta do El Niño chegou ao campo",
-      "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "A HORA DO SUL",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-05T10:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVElCa0lSZTIxWHhzcUJmYnRoQzQtVHh0d2VpYjEzY0tKQ2RteHhoZUFrc1ZNRV9VTFBCOWliRGdtSnV2V290MktMYnB6T0pxVEUxY0FLaXlvdnRhbkFkdDUtTzdyX0ctNFd0QUNJYVhtcTBzM0Rwc3Exc0FRNTRmZ3RCQ0JfU3JFckE?oc=5"
-    },
     {
       "titulo": "El Niño provocou prejuízo de R$ 26,7 bilhões ao agro de MG desde 2015",
       "resumo": "Leia a matéria completa na fonte original.",
@@ -16,12 +8,20 @@
       "rotuloData": "ONTEM",
       "publicadoEm": "2026-12-05T05:03:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWpkVjVUUmVMVlhFM0EwYVJIMVktYlE3U05JY0dNWlk2cmVnSXZ2N1R6aUdYamJscm9OWllwWDZqX3RqaDBrbi1CdVJiZXRIYXNNZEMzcm1rRmJkSGR2eGFYUFVlVkFIR1kwRThFbE5rNmEtdVJZN09TWVEtY085amdFNUVLY25ucU5Qdk5nTl9NTV9UX0N6cENYTGc1eEtYSGtmYlg0a0lNazQ?oc=5"
+    },
+    {
+      "titulo": "El Niño agrava estiagem no Nordeste e coloca Bahia entre os estados mais afetados",
+      "resumo": "Leia a matéria completa na fonte original.",
+      "fonte": "DE OLHO NA CIDADE",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-06T19:55:34+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0NOTzRXWXBwVXppWE5rbi1OdkFLYUR0cV9YeE55N1hIbWdjajh5dDZNRXhycXpYakxEUTJnS1EwZUJMVVZuallNeV8yX0JQRFhnWWFNWGJxQ1pJbml4bkw5M3VEV1NacFZlX09ldGN1MTR0Wk41dWNqVk9URzJBRHZPOFFBdGZCYld2cjlCYzFuV2dPdF9GeUNBUGllN3ZsMnNhUXhLekdRWms0MmEzczZn?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "PALOTINA",
-    "uf": "PR",
-    "valor": 96,
+    "cidade": "SERTÃOZINHO",
+    "uf": "SP",
+    "valor": 100,
     "seta": "↓",
     "status": "ALERTA CHUVA"
   }
