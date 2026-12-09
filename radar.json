@@ -1,27 +1,27 @@
 {
-  "atualizado_em": "2026-12-08T20:59:32.065206+00:00",
+  "atualizado_em": "2026-12-09T05:19:47.907279+00:00",
   "noticias": [
     {
-      "titulo": "El Niño intensifica cenário de seca extrema na Volta Grande do Xingu, enquanto Belo Monte mantém vazão reduzida",
+      "titulo": "El Niño causa prejuízos de R$ 26 bilhões à agropecuária de Minas Gerais",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "INFOAMAZONIA",
+      "fonte": "GIRO DO BOI - CANAL RURAL",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-08T12:00:52+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHprVkl6cXZiVF9WN3VuM3FFTVdDbWpoYUpJYzBMM1lxX1p6V1lUWFc4V1Uzd3hhSTdvWUNwSV96Um1hY2l6WjhHLUpNRFBJQWdsR0t6bDdlMTNHQ2h5RExWc3g2U1FZZHVOSi1LNlV5dnFvZVJhZWlYRnk3YWIwZk0xeXBTMktPMkZGbUkyeldjZURyVzRWNjNsR0VGRzdBSnlScUxWZmRZa093di16VWx5ZlktTUZKTEk0SkY3RkNhc3VBV2t2eTA0cW5NM2tmZlZzRHRJczBpUVUwNlN0bg?oc=5"
+      "publicadoEm": "2026-12-08T11:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU21Vbk02WFBsUkJacHA4SmFGNjg5VmhGb05tV3dQREpieVFqbzBBbUlyeEM2RFV2cHZRdzVDNHJQbUJzTnFNb0szNnlReDVXWUdhLXJzNU9UOHlkUTF3djUtcHpQRlBWRU1Uc1dVVUxFdlBOdk9Od1EwUHQ1T0VqSWluS2hGUFhPSnFfblhlUFJuQUYzX25aZFBMMm1RN3dhblNHdjhfOVFrRWhobnFJbWZlQW5ZeEk?oc=5"
     },
     {
-      "titulo": "El Niño causou R$ 167,5 bilhões em prejuízos aos municípios do agro, aponta CNM",
+      "titulo": "El Niño atinge força espantosa na costa da América do Sul",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "BRASIL 61",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-07T08:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkNDUFNwdzVveHp5dTlPMEZQYkQ5alhCNXJScU95cHl2ME5ZbUVVUTItbTJJdWljeURqbVpCRkxnYUN4UmRodE1ZSHdKbTRaSi1WTFJPTmx1d0ltQU9Ic3A2RkRXQnV1TS10NlRxNUllRVdTcFJCaG9pUUxWYW0tM3ZYMlNOWXlwM1gxdmJ5U2x0U2x6X09IeXNYd0VzZE9nanpiUVA2WXBfRUFOcnc5S3lR0gG3AUFVX3lxTE8tNmY2MWhTNXFHLUt3U1hWSXJoT2YtRUZWOHFPWEJCelZucDV1UnQyQ0pfbDZVUkhPSFB0QWVYdGM5ZUU3UWU1TlkyU0d2UW1uQ2gzWXdaRDBKVzhwd2I2VmUzSU5BcTlxcnoxdzZya0FJdkZORk1VbFBOZG1feE0xakE4WXBrUWtjcFlvbWpSWEh0TGI0NU5PYTc2enY2cWRVMFV5dmJUUjlrdEdfZ054Z2xlY0QzWQ?oc=5"
+      "fonte": "METSUL METEOROLOGIA",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-08T10:00:40+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQmZVUjVjNzJCVVZQNjUzZ0FKVkcyTlNuWTNJYnBuek5HNW96Vkg5V0N4dnMyRjJtWjQ4WjhRTWEtdVp3RkxaQmVJRkVFem5LMDA3Z09JUmNpWThiTDJkVQ?oc=5"
     }
   ],
   "chuva": {
     "cidade": "UBERLÂNDIA",
     "uf": "MG",
-    "valor": 38,
+    "valor": 55,
     "seta": "↑",
     "status": "SOJA · MILHO · CANA"
   }
