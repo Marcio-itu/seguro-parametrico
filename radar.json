@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-09T23:45:01.732906+00:00",
+  "atualizado_em": "2026-12-11T02:08:28.029506+00:00",
   "noticias": [
     {
-      "titulo": "El Niño intensifica cenário de seca extrema na Volta Grande do Xingu, enquanto Belo Monte mantém vazão reduzida",
+      "titulo": "Tempestades causadas pelo El Niño levam 21ª cidade de MS a decretar estado de emergência",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "INFOAMAZONIA",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-08T12:00:52+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcHprVkl6cXZiVF9WN3VuM3FFTVdDbWpoYUpJYzBMM1lxX1p6V1lUWFc4V1Uzd3hhSTdvWUNwSV96Um1hY2l6WjhHLUpNRFBJQWdsR0t6bDdlMTNHQ2h5RExWc3g2U1FZZHVOSi1LNlV5dnFvZVJhZWlYRnk3YWIwZk0xeXBTMktPMkZGbUkyeldjZURyVzRWNjNsR0VGRzdBSnlScUxWZmRZa093di16VWx5ZlktTUZKTEk0SkY3RkNhc3VBV2t2eTA0cW5NM2tmZlZzRHRJczBpUVUwNlN0bg?oc=5"
+      "fonte": "MIDIAMAX",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-10T10:11:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlA3aXhubk1XUms5UnJ0YnRwczJBSzlFYnZOLTMwX0tjd2w0amZJcy16UV9yeWE2czBKSEpyLW1mT2NjZ1d5eUN1WDBhTDQ1blVZODJVa2dsNldIdEZLb2NGdnlxR3BlT1M4TTAtNnk0MkpCNWptYkFRMEY2T2FUUmJaZnZiV0NyYmNfZU92LVVUa0MyMkNpaG1XN2Foak9raDB4WjdsVUNrRmlZTG56TFlVWjJEdw?oc=5"
     },
     {
-      "titulo": "El Niño: estudo aponta R$ 825 milhões em perdas agropecuárias no RN",
+      "titulo": "De perdas nas roças à seca dos rios, povo indígena Arara (PA) relata impactos de estiagens agravadas pelo El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SAIBA MAIS",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-08T13:28:26+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTnVyVlpDRDkzOXd2OEtIcUJPWFFfejJrY0ZRNXltUTFWcnZ4TVBKUUg4VGp2TXFOUWVMU2MxejFzcjQ1MHhYamZ1d0tmaWdUX0ZnNXdQQ2l2a3NWQkxhRWRwNE1GNU5wNzF2ejdpYjlMRVJXOHRCUkF3cTdpc1JWZHdPMGI3WVNNTmJjZ2ZTZXRxcjU4MUdvanJvczY2RXhF?oc=5"
+      "fonte": "| INSTITUTO SOCIOAMBIENTAL",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-10T15:11:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGYzV09EX2ZxUkRTYUNrTnFKeVoyeVFnY25NelluYjFITnlSczR6N19uN0RpWmw0cFVkZDF3OHVoaW1uYU1fX3MyTGM2dFBlOU9BM2RZX3NXTHRJaW16YUo5ZS13dU0yU2JNQXNrUVU5VnFJd0k3OW1kT24xNlQ4M3lwUHpMd2NjSFk3OVN2SE1vejhOT3RXa25YNjlfdHlCbHFubU1VY0JDZ1FfVENNUFV4U1RoUWljd01aS253cy03ek9oOHZj?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "RIO VERDE",
+    "cidade": "CRISTALINA",
     "uf": "GO",
-    "valor": 27,
-    "seta": "↑",
-    "status": "SOJA · MILHO"
+    "valor": 100,
+    "seta": "↓",
+    "status": "ALERTA CHUVA"
   }
 }
