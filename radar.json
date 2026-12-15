@@ -1,27 +1,27 @@
 {
-  "atualizado_em": "2026-12-14T00:17:19.222177+00:00",
+  "atualizado_em": "2026-12-15T05:49:10.900301+00:00",
   "noticias": [
     {
-      "titulo": "El Niño acende alerta para a produção de soja no Tocantins; entenda os riscos",
+      "titulo": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "JORNAL DO TOCANTINS",
+      "fonte": "GLOBO RURAL",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-13T20:29:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0dWZk1FLWJvQXJfUVUwZVFPcTA3SWJHSkZFNEpkM1FlRVUxSHAtRWxROUhCMUNORDA1dGZFY0JaVXNocVV5UTZpSnloZ1MweDdRUVRXWGxEYTk3endHVUR0dDhYcGlxN0JscHE1WGdjMFVxdXVaVkRYLU9xU2tJSlptNTFpbDdael81SVVSSUlSLVpYcHFZcmVoTDdLakpyVlI4UVExdFJqS0tTUm5jMi1JcFNqcTlzUUFRVjF3N3N1YzVzLVFqQ3lDdw?oc=5"
+      "publicadoEm": "2026-12-15T04:00:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3dxbXljNUNDWWFKM3NMd3JRU2xQbzhUaWtpX1lxejItSVM5VG1NYTV1LU5BdHdQbUxQLUd2bVJUX0xvSVIyRmtpUWRLVUlnTUI3M203UGFRSFJZMFJ0aHpkWHFKMnMwdGI0bjJBMTl2RXIxaUM0a2hiRmk5YXJXSkpIc1h4NndZVUxlSmtrMk1IbjRvNGlpVElBdlA3c3kyc3dWd3RFUTc5Q3A2UDRFbUppT2tMSzlsLWpELVJIS3ZWYUNRUkJERlRUaEl6TUVqVm440gHiAUFVX3lxTE1MenotRHBORHlNM1pnZG5JaG1NTDFkZWF1WWtzcFdJUDZlbjZ6LXpTVkNoUHVIaFV6OGJzY1hIZXBvUkJwLWlyazU5Z0Jib2FCbHpyVVNmTjR2U2g3TENYVjE2NFdpOWhFY3Z4N3F0SlJPRExtSUNxcVoycjY4OW14M0VNQmgtQ2w0Z1NEM2dqemFRN0xYSjdvR2xEV216TjZ0cURHQ0o0M2FuWnFpQWVpZDlnenN6aUctRjJSYVVPTGdiSHFQYWtaZ2Vxak5SQUpKdmtnOUgwa1VZVjlzSHRRVGc?oc=5"
     },
     {
-      "titulo": "O Brasil está pronto para o \"Super El Niño\"?",
+      "titulo": "El Niño pode seguir forte até março de 2027: o que esperar do verão no Brasil",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SENADO FEDERAL",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-11T23:21:55+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeUlRVVAwVE1wdGVlVDF6RzB1WWNTZTNxekhkWVVJS1h3SGZzU0l4ZXF4dktvaHZtZVZhQ0cyeUVtbmtwdFhkeF91MWEtejVyWTJuNVZnYnNDRzA4LVVWcFhUeWw4QU5WRDRWNkdUeXUzRVRyWDU4dTBvZmZmVktYdDVKQzVya2kwNjAxT05KU09vVjBleDltcTRybHozVXdX?oc=5"
+      "fonte": "SITE GLP4",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-14T21:45:20+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTh0Z3ZQbG8wNTBEby1TUHRuVVZDNEc1cFpBMGxBM3BtX0o4OHgxQlJSQkZ1clFMN3JYYm9oVlVieno2WU9maTVObUtNblZuUG9sdTdYVjRPUlpjUGJmVlNrZnBaam01X1NTNXhyOTZ4bnVZSnN6RnROcnQ1NGl2bG83TXAwTy1DRzBPT0t2Uk1EV3VqRmtLeVFRMkNQSUNTc1Fv?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "BALSAS",
-    "uf": "MA",
-    "valor": 76,
+    "cidade": "PALOTINA",
+    "uf": "PR",
+    "valor": 100,
     "seta": "↓",
     "status": "ALERTA CHUVA"
   }
