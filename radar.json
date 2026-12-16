@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-15T05:49:10.900301+00:00",
+  "atualizado_em": "2026-12-16T03:58:58.373267+00:00",
   "noticias": [
     {
-      "titulo": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
+      "titulo": "Ministro André de Paula inaugura novo centro de previsão do tempo do Inmet e reforça ações contra impactos do El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "GLOBO RURAL",
+      "fonte": "LEIAGORA",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-15T04:00:01+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3dxbXljNUNDWWFKM3NMd3JRU2xQbzhUaWtpX1lxejItSVM5VG1NYTV1LU5BdHdQbUxQLUd2bVJUX0xvSVIyRmtpUWRLVUlnTUI3M203UGFRSFJZMFJ0aHpkWHFKMnMwdGI0bjJBMTl2RXIxaUM0a2hiRmk5YXJXSkpIc1h4NndZVUxlSmtrMk1IbjRvNGlpVElBdlA3c3kyc3dWd3RFUTc5Q3A2UDRFbUppT2tMSzlsLWpELVJIS3ZWYUNRUkJERlRUaEl6TUVqVm440gHiAUFVX3lxTE1MenotRHBORHlNM1pnZG5JaG1NTDFkZWF1WWtzcFdJUDZlbjZ6LXpTVkNoUHVIaFV6OGJzY1hIZXBvUkJwLWlyazU5Z0Jib2FCbHpyVVNmTjR2U2g3TENYVjE2NFdpOWhFY3Z4N3F0SlJPRExtSUNxcVoycjY4OW14M0VNQmgtQ2w0Z1NEM2dqemFRN0xYSjdvR2xEV216TjZ0cURHQ0o0M2FuWnFpQWVpZDlnenN6aUctRjJSYVVPTGdiSHFQYWtaZ2Vxak5SQUpKdmtnOUgwa1VZVjlzSHRRVGc?oc=5"
+      "publicadoEm": "2026-12-15T19:05:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOW1OWWpTRDNlUDRGa0RrY3BtNGRQb1Z6WWhGSFM1SUx1ZWtTbUp3LWpNeEJQWi12MEtGQjdvQlB5Z3UwZjBmbWFuWjhuLU1mMnlxRnlIX1VUUGR5OTZHVDA2OGpxNEQ4Z0dwWDdrRXVlUzNMcldiSlQ2QzlNYXlyVVF5b1FxVmlZOFo5Z0xTVXhVYk5NbVBOd0hZNFNhMUd2Uk5aenZBem54ckZ0MmNpaWRwdGFEX3RCSTgwc0MxWU9kdzdyUllWTzdscFJXWEppWGRkM3J1eVNyQQ?oc=5"
     },
     {
-      "titulo": "El Niño pode seguir forte até março de 2027: o que esperar do verão no Brasil",
+      "titulo": "Como o El Niño pode afetar sua região? Plataforma oferece projeções climáticas",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SITE GLP4",
+      "fonte": "MONGABAY BRASIL",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-14T21:45:20+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTh0Z3ZQbG8wNTBEby1TUHRuVVZDNEc1cFpBMGxBM3BtX0o4OHgxQlJSQkZ1clFMN3JYYm9oVlVieno2WU9maTVObUtNblZuUG9sdTdYVjRPUlpjUGJmVlNrZnBaam01X1NTNXhyOTZ4bnVZSnN6RnROcnQ1NGl2bG83TXAwTy1DRzBPT0t2Uk1EV3VqRmtLeVFRMkNQSUNTc1Fv?oc=5"
+      "publicadoEm": "2026-12-15T19:13:39+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDAyNmgyZkJqQTBQd3VTTm5vQnAzUnd6ZVBXTXptOU4xeENCeU5ZVnZxQzhnbUZ3N3BGdURIc3hsaWpJVUlXQzdsNEdkNmxCQXU4U0ZDeTJvNzhXY05EajdCcEVnYVg5VzJQN2M2bllibWp1eURudVJSNjJCNGRhVS15SW5IcTBHQ0h6TUlGNzJndWdNVDJNMEtlR0ZjUWV4R3NuckFGcnE0RUlQT3FCZ0RrUnBoeXkzejVLclVLNFk0ZUFvaENZ?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "PALOTINA",
-    "uf": "PR",
-    "valor": 100,
-    "seta": "↓",
-    "status": "ALERTA CHUVA"
+    "cidade": "SORRISO",
+    "uf": "MT",
+    "valor": 69,
+    "seta": "↑",
+    "status": "SOJA · MILHO"
   }
 }
