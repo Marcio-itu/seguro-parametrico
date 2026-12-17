@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-16T19:11:58.517338+00:00",
+  "atualizado_em": "2026-12-17T01:38:54.392802+00:00",
   "noticias": [
     {
-      "titulo": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina",
+      "titulo": "Banco alerta que o mundo está subestimando o poder do El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "AGÊNCIA BRASIL",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-15T13:32:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW56VzBxbHF4YkY0czNYRGpOclFrU01SWl91NGNmSHRGdER3TTc4THNRYWhQeU5OWWhJeThPZ2dQazRmNFhYVVo4aEx1MTlpVDlmTTV3VDhlM2s4Z1NrdHd0Q3I4emVWdGhWQWJqdVpFdWVuNDk1QlJldzA2RWMxdkk4UFpqR2FCX3VzRGlYUjVfMVRoTlc2X2JlSENUZU5BcDRCSk5feWhHc1FxTEk0NC1relpMdHRHM2MtWkpRQzg0RDJodjItbERsNEI?oc=5"
+      "fonte": "COMPRERURAL",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-16T20:15:51+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYldjTzlFSGxyRmFRcnNfdTNSeUNQcmdaVlF0X3JGeW9scW96SUtRUTZnRldOakdwcFNKdllrTWdvdWwyRzBiYWdlZ0h5WVVRejItMnp1UW1kZDRVSkRPTVk1NDFJZUtDSlJOemRXc0RDZ1dzY1JXR1FmRVZHSEY5NjRNcmJrdzZtOEtpZkZjekt4NmFz?oc=5"
     },
     {
-      "titulo": "Safra de grãos 2026/2027 deve sofrer impacto do El Niño",
+      "titulo": "El Niño muito forte deve marcar o verão 2026/2027 no Rio Grande do Sul",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "BEM PARANÁ",
+      "fonte": "CANAL RURAL",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-16T01:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0ZDNGxoVmVXVUwtTE5rMDRDLWNSckdWeGM1dXFrS1NZaXFfQVVxTGR5SldsSkRtNnUwcVdpV2Z1TGd4QkRfYmhrSmRZOUczVFFYRnJZbU95SkJkcDVOSi1pWi1FUmVjLWtqVHMzaU9VRFFHVDlTWDlMdHd4c2tiaWxxcmQwTVBPdzVIZWlfNlp4RDBJRWVLVFRWWjR1UDctSEZFdW930gGrAUFVX3lxTFBaS1NMaUNDYWFYUzVzVWxSbUJNV1hBRzN6MWxGbjZzQ1VXRUdKMzFGSGxidHhPbnZaOXpYMHo0Y3AxMkpaRHhTRmpOekxtaFcyRFF4Sk5ycmFtemQ1VHZWcjlWT1JZZUxiRkVOLU1LSHczbUV1ZkVvOHVkYUVsb1BtYkZ6dThPbnBlQ1pKR185aFhqRS0tenRUVFVaWWdDNGN2TEJrZU9SdHQ1Yw?oc=5"
+      "publicadoEm": "2026-12-16T17:36:36+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUU02TG12dmQ4NFRMbE5yR0pEWDVSTDcwSFRDWGlnNHRZZ01YZnQ0SnphZmtpTlV6MXpubmFWRi1YS2dSLXJYQzBRNGliQjYxemZ2dlZscl8tOVFhbm5GS3UxTXBHVEtDODNENUxTWlFpbjB2SVp6ZzlDd1NIY3RTTHlTQy1NempoRmFXb2VjRkY4V2JLSUZWN29mVkZ3N0x6aDFKRGM4SkJnRDJmWUJQakNERQ?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "L.E. MAGALHÃES",
-    "uf": "BA",
-    "valor": 84,
-    "seta": "↓",
+    "cidade": "SAPEZAL",
+    "uf": "MT",
+    "valor": 96,
+    "seta": "↑",
     "status": "ALERTA CHUVA"
   }
 }
