@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-17T15:28:01.329168+00:00",
+  "atualizado_em": "2026-12-17T23:58:54.965444+00:00",
   "noticias": [
     {
-      "titulo": "Com El Niño, safra de uvas viníferas deve ser menor em 2027",
+      "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "CNN BRASIL",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-15T08:00:48+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXZjNm1PTVFhUGUtUVlpNXcybk9FOVQ5cGhweVJxbjJyNHdqbEdKRlF1VU5GUnk5TFpnSUJYcEhNSVVyM2NiRzl6dXdYRGcwcUNYOHAtUzVLZUpoUnF2VGVWSG1rdGhVbjlZckRxaXVONVVsdkJyeldiRFVjMHpnMVpjd3hRV2ZtWE1HSHQzVkFQelN6TWVjbzRMcy1YZ3pXX3pKaXk5Z3N1OHJzLXpveGNR?oc=5"
+      "fonte": "UN NEWS",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-17T06:13:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZGNKZkI3UXAzWWxqcXVRang5eF90SnhUS0FyTF9XRFN3R2RyenR3dzY4QnB2ZTd1WWpOVG92Q1VJOXlwdDdDWjVvSHNnYVVGdmJrSTN6QQ?oc=5"
     },
     {
-      "titulo": "El Niño muda o clima e desafia a resiliência das lavouras",
+      "titulo": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "FOCO NACIONAL",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-16T19:32:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLWpDSk1sVGlyaTRpQkxnYzFvei1zS3NWa2NoQWowRUs4VlhHbEh3RFVQWmpFTHpZRDNMSG0ycExuSklDeFY5TFVsSEVBemdVVUQyUXloNElwX3BZQVU3eW9DN2NuTG5kWnBsUVFCUGVsZEdHZTcyc0ZLdnV0Z0kyMw?oc=5"
+      "fonte": "AGÊNCIA BRASIL",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-15T13:32:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW56VzBxbHF4YkY0czNYRGpOclFrU01SWl91NGNmSHRGdER3TTc4THNRYWhQeU5OWWhJeThPZ2dQazRmNFhYVVo4aEx1MTlpVDlmTTV3VDhlM2s4Z1NrdHd0Q3I4emVWdGhWQWJqdVpFdWVuNDk1QlJldzA2RWMxdkk4UFpqR2FCX3VzRGlYUjVfMVRoTlc2X2JlSENUZU5BcDRCSk5feWhHc1FxTEk0NC1relpMdHRHM2MtWkpRQzg0RDJodjItbERsNEI?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "RIBEIRÃO PRETO",
+    "cidade": "BARRETOS",
     "uf": "SP",
-    "valor": 98,
-    "seta": "↓",
-    "status": "ALERTA CHUVA"
+    "valor": 68,
+    "seta": "↑",
+    "status": "CANA"
   }
 }
