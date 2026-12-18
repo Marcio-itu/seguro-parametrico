@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-17T23:58:54.965444+00:00",
+  "atualizado_em": "2026-12-18T15:28:14.875910+00:00",
   "noticias": [
     {
-      "titulo": "Pequenos agricultores, em Moçambique, já sentem efeitos de um forte El Niño",
+      "titulo": "Super El Niño pode reduzir a produtividade da soja em MT na safra 2026/27",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "UN NEWS",
+      "fonte": "CANAL DIÁRIO",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-17T06:13:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KZGNKZkI3UXAzWWxqcXVRang5eF90SnhUS0FyTF9XRFN3R2RyenR3dzY4QnB2ZTd1WWpOVG92Q1VJOXlwdDdDWjVvSHNnYVVGdmJrSTN6QQ?oc=5"
+      "publicadoEm": "2026-12-17T23:30:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2puVXFWQUpRQzRXSmxNZ28taTRnVEhXU0JhVU16Z3dhSlpsRzNsamxPMXJ1YVN6bWItUWN1ZkFta01jRncxUW9TeTFTdEZXVTJSMmR3RTdOYWJjRU5FcVVFMWR4QUtaLThRb09DWnJsVEc4QWJxdjhUWFNKTkpMWHhkVXQ2bEdaM3QzcVhKQTdmdEFjMUNnd0UySXlQZW5ScGg5Ynp3MUdoTG5S?oc=5"
     },
     {
-      "titulo": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina",
+      "titulo": "Depois de El Niño muito forte, La Niña ganha previsão para 2027 e acende alerta para produtores",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "AGÊNCIA BRASIL",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-15T13:32:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLW56VzBxbHF4YkY0czNYRGpOclFrU01SWl91NGNmSHRGdER3TTc4THNRYWhQeU5OWWhJeThPZ2dQazRmNFhYVVo4aEx1MTlpVDlmTTV3VDhlM2s4Z1NrdHd0Q3I4emVWdGhWQWJqdVpFdWVuNDk1QlJldzA2RWMxdkk4UFpqR2FCX3VzRGlYUjVfMVRoTlc2X2JlSENUZU5BcDRCSk5feWhHc1FxTEk0NC1relpMdHRHM2MtWkpRQzg0RDJodjItbERsNEI?oc=5"
+      "fonte": "NSC TOTAL",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-18T11:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVU41UmMwNnNWUXFlSEExQ3F1YTl1TnVGcS1Dd25xekNzVFVxaURmbWU4SW00TXBUSnMzNXdoaldkcVd4Uk5BeS1CZjY5SGFQSTZ4NmFyOVVQc3VxTTBzaUR0cDk5M1VRc3pZTHFzSTUybWxEa0M0LWxHNmJtQlpSekxrclhvZlNkTlR4WUxGOEpxVzNMdWM1MVkwbF8yVm9tRDZfY19RTEgxcVNZOW93S2hTTzA2dnRPckJJWHVTdEc2X1RYT1o4?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "BARRETOS",
+    "cidade": "SERTÃOZINHO",
     "uf": "SP",
-    "valor": 68,
-    "seta": "↑",
-    "status": "CANA"
+    "valor": 92,
+    "seta": "↓",
+    "status": "ALERTA CHUVA"
   }
 }
