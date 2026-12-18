@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-18T15:28:14.875910+00:00",
+  "atualizado_em": "2026-12-18T23:58:23.859422+00:00",
   "noticias": [
     {
-      "titulo": "Super El Niño pode reduzir a produtividade da soja em MT na safra 2026/27",
+      "titulo": "El Niño ainda nem perdeu força, mas La Niña já entra no radar do agro para 2027",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "CANAL DIÁRIO",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-17T23:30:02+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2puVXFWQUpRQzRXSmxNZ28taTRnVEhXU0JhVU16Z3dhSlpsRzNsamxPMXJ1YVN6bWItUWN1ZkFta01jRncxUW9TeTFTdEZXVTJSMmR3RTdOYWJjRU5FcVVFMWR4QUtaLThRb09DWnJsVEc4QWJxdjhUWFNKTkpMWHhkVXQ2bEdaM3QzcVhKQTdmdEFjMUNnd0UySXlQZW5ScGg5Ynp3MUdoTG5S?oc=5"
+      "fonte": "GZH",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-17T15:07:16+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcE9mOGdvOXA0WUNfQVk0WkZNS3FWaS1zd1A3Wi1PVVZjamlsZzRwRy1pMk5aRXV3QWVwNlFCVGJHUmJ4TGdrNHBFcVd5VS1HN3hFcEtDOEVRVXF1dkowdjZySE5Ja2hPQlhmM3phQm9xeloxNjRoaklRSW9rYTA5a0tPcWpueDFzVHU1Zy1LckpHTzA4QWNmR1RxcUozdDRCV2JvbVprV1RhRGE3WEhMVkE4V3ZYc3Y1RmNMOWxRMjRHbGVJdVpBRnBINWRZclVQaTVidk93OTktQnJteEJPcUwyYVB6QmVrRmtFWEpuTEpLQmlzUTJJX1pHUGRrVEhJNXFXM25sMkRzdmFXQkFPYmdR?oc=5"
     },
     {
-      "titulo": "Depois de El Niño muito forte, La Niña ganha previsão para 2027 e acende alerta para produtores",
+      "titulo": "El Niño pode afetar produção e preços da soja e do milho em 2027",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "NSC TOTAL",
+      "fonte": "PRIMEIRA PÁGINA",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-18T11:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVU41UmMwNnNWUXFlSEExQ3F1YTl1TnVGcS1Dd25xekNzVFVxaURmbWU4SW00TXBUSnMzNXdoaldkcVd4Uk5BeS1CZjY5SGFQSTZ4NmFyOVVQc3VxTTBzaUR0cDk5M1VRc3pZTHFzSTUybWxEa0M0LWxHNmJtQlpSekxrclhvZlNkTlR4WUxGOEpxVzNMdWM1MVkwbF8yVm9tRDZfY19RTEgxcVNZOW93S2hTTzA2dnRPckJJWHVTdEc2X1RYT1o4?oc=5"
+      "publicadoEm": "2026-12-18T17:24:09+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzdXOTllYTFWRUNkMU5BbWRadjh3N1B2MThaY0x2RXlpeUQyeHVWYmpMT2JoTHo3R2E0SFlMZDFXUVMzbzIwaS1ZTkh6d2lBNGlER21hWGhQcENKRGZfUC0zdV9valdXZXp2b0RGZFFENlIydElOVHpKNmRqRjlCR3ZOalMwU1dZMnJGODAxM0tvVXZicFhIUktvUlZOaWVYLXNJUGlQdlBvQ2xHdUtvdEY3aEdLekY2TVc5cHR3cw?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SERTÃOZINHO",
-    "uf": "SP",
-    "valor": 92,
+    "cidade": "CRISTALINA",
+    "uf": "GO",
+    "valor": 69,
     "seta": "↓",
-    "status": "ALERTA CHUVA"
+    "status": "SOJA · MILHO"
   }
 }
