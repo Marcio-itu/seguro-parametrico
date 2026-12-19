@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-19T18:57:08.055627+00:00",
+  "atualizado_em": "2026-12-19T23:37:37.228109+00:00",
   "noticias": [
     {
-      "titulo": "El Niño: teorias conspiratórias sobre “fabricação” do fenômeno repercutem nas redes em meio à intensidade do evento climático",
+      "titulo": "Atlântico mais quente reduz impacto do El Niño, mas chuva acima da média no Sul e menos água em março no Centro-Oeste preocupam",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "AFP CHECAMOS",
+      "fonte": "AGRIMIDIA",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-18T16:57:51+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuNkM4SXpaVTBvc0lEZU9fZDhubzM0R0RqTmxNR1BidDhTWGQ4TXU0bmVKTmJRNVZCX3paVWZOYVp1WkZVcmo2Q3R1T0w1RFVDbzZ2Xy1Tbw?oc=5"
+      "publicadoEm": "2026-12-18T11:33:46+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTzZNbHozNVZIY1VKNUJpNU1VOE4wUlhPUXFqa1Y0Ql9pYUpuNFp2UnZmd3A5MlFqbmRUOTd5aXpkbWpuZ3RFT2xNYXQteWd0TjAwVTNjTEtMRUx2NlE1R0dJdUVCcVZua0l0UVBmR0FLYy1ibjBSOTZ0b3huRTI1RHJqSzV0ekZpQlc5RnFfZkswYkdpUFNkR3RMTU5xa1FfaDZhY0F4X0Q0NTVuNnVya1BJMDE5ek1HZmZIOFJqbU10bExzbHJFeXROZXB3VDJBdGFlR0ZHMGpjMVJ3alpxZE8teHNKT2d1Nmp4QWFMckpVZmRzaUZSd1dXcGx4T2N2N0cwaVZ5bUUxWDVHSnNHLXhPZw?oc=5"
     },
     {
-      "titulo": "Super El Niño e fósseis farão de 2027 o ano mais quente da história",
+      "titulo": "El Niño: verão em SC deve ter chuva próxima da média, mesmo com influência do fenômeno",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "CAPITAL RESET",
+      "fonte": "SCC10",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-18T10:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0YyWjFQc1NIV2JFVWR2ZU5vWFlNQmRjUUYxQXJuWUpTc01LdHJZMS1nQ29nWG5EdGxTOXVDVUZFWWxCSV9mRnFZTHloLU44UWhnQndTYzcyM3E4Vm9HZVZWTWV5SVNKZnRuanRCbHJ3eGZHWGp2S2J0bGhrS1FJZ0xzT2s2SGJ5U29zTTgxTjRyM2gxcGJqN2ZQZndTbU00T3JTZFA4Wldudw?oc=5"
+      "publicadoEm": "2026-12-18T13:10:18+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWXZwMzhKWDE1S3Q4bVpIZVZmQ0p5UTJrbUlBTkk4bEZ6OXBOZEE4Zk1IM0hJMUIxTUR4YTF2ek9zbWlLeEF1ZE1mak05TTBrcElwaXlYRG1nTTQtbklhOHBhMXZiXzA5VW1raHQxdm9laU1XbFZCTVE0bVRtanJua1NiTU8wcEZOY1hnTlNWQW1zYnZ0ZFpValRwMDkyRmJQQmRzNmhlR3pGUEMyN21CdDJnV29SVHE0b3kyczVLaw?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SAPEZAL",
-    "uf": "MT",
-    "valor": 53,
-    "seta": "↑",
-    "status": "SOJA · MILHO"
+    "cidade": "L.E. MAGALHÃES",
+    "uf": "BA",
+    "valor": 10,
+    "seta": "↓",
+    "status": "ALERTA SECA"
   }
 }
