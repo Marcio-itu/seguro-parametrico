@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-20T18:58:19.200414+00:00",
+  "atualizado_em": "2026-12-20T23:59:50.454129+00:00",
   "noticias": [
     {
-      "titulo": "El Niño aumenta risco de temporais, calor e estiagem no RS; veja orientações do agro",
+      "titulo": "El Niño aumenta o risco de chuvas intensas no verão gaúcho",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "RÁDIO ITATIAIA",
+      "fonte": "AGROLINK",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-19T12:40:23+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2VxOU5ReWdnUkVfRlpJUURJcUdDNDMxOGxLclNTdDhhUGt0TXNNZmVzMW5OVEttN0plcE1ncTdiWWFvV19qSDNVbTA2b0QxM1JlOTBQa1huZXBYTll3VzQzdVduSVYxYmhibVYxdjNIdlUzZnNWNExyTnFheElpMGxwZTN6bXBSQ0g5SDAzZUhJQVhRWE93dWFCWWQzUG5fekR0SGpSLVJrdw?oc=5"
+      "publicadoEm": "2026-12-18T17:26:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX2w0dkdxal96VnNBMzRrVXotVjQyVTFvSjBGMUFiSmtybHBvX2c4RlRaa1hxSm8xOHB2Z0ZXbGhGRjU3VkdJSl9LYzRwR3pqTjZTNllyX3pNaFFLbngzZzB3R0lNcDY3RjAzZC1pYV80RTN5em9Qd3JPVWR5MV8wMXBYcVYzQ1JjQ3hwTG9tZnZUTVZNY2V3bGdtc3NNWnZpN1VlZjdWYjcwQ0k?oc=5"
     },
     {
-      "titulo": "Previsão de mais chuva no final de semana mobiliza gabinete da operação El Niño",
+      "titulo": "El Niño e mudança climática elevam temperaturas na Califórnia",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "HORA CAMPINAS",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-19T21:16:46+00:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSVJGUDVzMVI2b2dyMWxubWhqM1p1UGI2dUVaUDZ4U3NjLWVROGtNZHBtQ0prV3ZkNUlidmx1YWJnZ1NOTUpRbFd1V2NIODZzbG9XNmRBZThZNDRzNmZXT1NUb3hfRlNJc0dBZGF1cWo0Z1pZSllYcmV2ZkpaaUpzakZmdHUxWjlvdEpYeXA3OVRVZGdNcEU0YWNaOHM0UFdUQm9jeXNZMHJKZWdu?oc=5"
+      "fonte": "UOL NOTÍCIAS",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-20T20:41:10+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQenFaTWdfMXNyQTVRU2hESENiZ3JKMWY1SW94ZGlVWFplaXZLRFNQVG1BUVZsZnZJclAxdFR4c1djb2l6NjFvbno4bW9nTjBqUnVLOWdCVVNhZC1hRG0tMzhkQ3BJd0wtVHJ3MmhGVkItOF9RR0kzcnM0X1pQc3RJVC1yOXUzeUdJSTYzcGhVMnlscEhXQ0RJU0JMTlh5dnV0Vm9qM3ZfOE9ubzg2SkJvRnZUMS1yVHRaOHZOLTMxSWd4TnNzVHdDZW15Y29BTGpuaFE?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "L.E. MAGALHÃES",
-    "uf": "BA",
-    "valor": 47,
-    "seta": "↓",
-    "status": "SOJA"
+    "cidade": "SORRISO",
+    "uf": "MT",
+    "valor": 53,
+    "seta": "↑",
+    "status": "SOJA · MILHO"
   }
 }
