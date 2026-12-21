@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-20T23:59:50.454129+00:00",
+  "atualizado_em": "2026-12-21T18:19:57.713082+00:00",
   "noticias": [
     {
-      "titulo": "El Niño aumenta o risco de chuvas intensas no verão gaúcho",
+      "titulo": "Previsão do tempo: Verão 2023/2024 no Brasil tem calor e chuvas",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "AGROLINK",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-18T17:26:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX2w0dkdxal96VnNBMzRrVXotVjQyVTFvSjBGMUFiSmtybHBvX2c4RlRaa1hxSm8xOHB2Z0ZXbGhGRjU3VkdJSl9LYzRwR3pqTjZTNllyX3pNaFFLbngzZzB3R0lNcDY3RjAzZC1pYV80RTN5em9Qd3JPVWR5MV8wMXBYcVYzQ1JjQ3hwTG9tZnZUTVZNY2V3bGdtc3NNWnZpN1VlZjdWYjcwQ0k?oc=5"
+      "fonte": "RÁDIO ITATIAIA",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-21T12:08:58+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEMtUG84aFF1WFBtVy1VTXFmc2hNMWlCMDR6dDhJRmZSS3NJSUVDUmlDVWkwcEp1UWlVd0NsMGpjOEh5MVVZZ0hXaG1zdGZ5ZEhIVExybGxkc09uTVFHeTJ6cC13eTJwbVVUX2IyRURESDcxWERsZ0RraGJRZm9tREdHellIV21xVy1JQ0tzWEt1cmM4?oc=5"
     },
     {
-      "titulo": "El Niño e mudança climática elevam temperaturas na Califórnia",
+      "titulo": "RS tem risco de temporais e chuva intensa na semana do Natal",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "UOL NOTÍCIAS",
+      "fonte": "BRASIL DE FATO",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-20T20:41:10+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQenFaTWdfMXNyQTVRU2hESENiZ3JKMWY1SW94ZGlVWFplaXZLRFNQVG1BUVZsZnZJclAxdFR4c1djb2l6NjFvbno4bW9nTjBqUnVLOWdCVVNhZC1hRG0tMzhkQ3BJd0wtVHJ3MmhGVkItOF9RR0kzcnM0X1pQc3RJVC1yOXUzeUdJSTYzcGhVMnlscEhXQ0RJU0JMTlh5dnV0Vm9qM3ZfOE9ubzg2SkJvRnZUMS1yVHRaOHZOLTMxSWd4TnNzVHdDZW15Y29BTGpuaFE?oc=5"
+      "publicadoEm": "2026-12-21T14:54:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEhSRW0xSDlGTGhfOW5JVC1HakhJNW43b3Y3dHNuZWhvRzVPaTREUEdPOE15MDBiZXFVcGl3TnJ1YzNsUlU0NUdwWFowZjZCNkdGcTRMZEpYdzZUekpUdWVMc3M4cmdxWW9YWDVJSmU5aW14c2pIUmFCUkk4RHFHM3R1M2xZS2FPUnQ0UlMwUFF1NUl0Ql9fTlR5dF9hazlRN0xGdWh5bw?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SORRISO",
-    "uf": "MT",
-    "valor": 53,
+    "cidade": "L.E. MAGALHÃES",
+    "uf": "BA",
+    "valor": 8,
     "seta": "↑",
-    "status": "SOJA · MILHO"
+    "status": "ALERTA SECA"
   }
 }
