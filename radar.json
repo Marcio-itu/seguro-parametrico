@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-21T18:19:57.713082+00:00",
+  "atualizado_em": "2026-12-22T02:27:51.236494+00:00",
   "noticias": [
     {
-      "titulo": "Previsão do tempo: Verão 2023/2024 no Brasil tem calor e chuvas",
+      "titulo": "Início do verão: El Niño traz calor e chuva forte ao Sudeste e ao Sul",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "RÁDIO ITATIAIA",
+      "fonte": "WWW.PORTALVIU.COM.BR",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-21T12:08:58+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEMtUG84aFF1WFBtVy1VTXFmc2hNMWlCMDR6dDhJRmZSS3NJSUVDUmlDVWkwcEp1UWlVd0NsMGpjOEh5MVVZZ0hXaG1zdGZ5ZEhIVExybGxkc09uTVFHeTJ6cC13eTJwbVVUX2IyRURESDcxWERsZ0RraGJRZm9tREdHellIV21xVy1JQ0tzWEt1cmM4?oc=5"
+      "publicadoEm": "2026-12-21T11:43:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGJWdWFBZXRCUUVYZGJadXJoV2xrZFdhTEZYaTNfM1Rvc3drUkRzcXF0MVk2V1RoY2h6YU5VODg4SGI5VjdsREY4Y1hxdjYtRWtjSkczdE96aWhEQzhrMUszSnliV1MxTkNjMHNsdk5RWGVUa1ltaXhxTHRsWnhDVXI3ajNkazVQb1Iw?oc=5"
     },
     {
-      "titulo": "RS tem risco de temporais e chuva intensa na semana do Natal",
+      "titulo": "Gazeta de Limeira",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "BRASIL DE FATO",
+      "fonte": "GAZETA DE LIMEIRA",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-21T14:54:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEhSRW0xSDlGTGhfOW5JVC1HakhJNW43b3Y3dHNuZWhvRzVPaTREUEdPOE15MDBiZXFVcGl3TnJ1YzNsUlU0NUdwWFowZjZCNkdGcTRMZEpYdzZUekpUdWVMc3M4cmdxWW9YWDVJSmU5aW14c2pIUmFCUkk4RHFHM3R1M2xZS2FPUnQ0UlMwUFF1NUl0Ql9fTlR5dF9hazlRN0xGdWh5bw?oc=5"
+      "publicadoEm": "2026-12-21T13:56:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmFkRmlTbVl4TGNJWDhWZFlKczAzY0E3ZFMzNWpPM3FoYTljd2Ftc2kxM1NpekVYUnN6ZVZPMmV4RU8xdDlwVWdrZVNSdHE5NFdrOEJ6U1l6cS1LWDBMSnNkd0FJdVZqXzNPQmR1VlRwRXlMVzRmRjR4UFk0b2VSRDFBMzNKdzIxLS1IR2QyaG1TUGpXV1hxRHlEM3Y1MHpfZFhVcm93OF8wNVJsQWVRWHl1SlBCQTZIUVduT2dZQ2F3S1BkTVhjek9ZXzc5Mi12OEZjbQ?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "L.E. MAGALHÃES",
-    "uf": "BA",
-    "valor": 8,
-    "seta": "↑",
-    "status": "ALERTA SECA"
+    "cidade": "SERTÃOZINHO",
+    "uf": "SP",
+    "valor": 43,
+    "seta": "↓",
+    "status": "CANA"
   }
 }
