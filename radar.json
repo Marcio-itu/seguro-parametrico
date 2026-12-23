@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-23T00:51:22.901281+00:00",
+  "atualizado_em": "2026-12-23T16:04:40.975212+00:00",
   "noticias": [
     {
-      "titulo": "Verão 2026 começa com El Niño forte e risco de seca na Amazônia",
+      "titulo": "Sob El Niño, Brasil terá verão com múltiplos focos de atenção — Instituto Nacional de Pesquisas Espaciais",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "TV SIM BRASIL",
+      "fonte": "WWW.GOV.BR",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-21T04:43:29+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2NyTmoyZkRodzEyVzI4WmpVZ1VnUnNIVTJiaFNkbi1WbGYzWkwwLTdETlJoaEdUYVlTSDg2T3lWeFd0WEVhLTRTb210Wkt0WUY3QUhGYVFuRkpiVVZ6bWhnNHNqU1hUQzE3SERHN3QtdW5hS2R0MF9kbjFQRmIxMnBtRjJmTHhKeFlRdjNmSEtnNF9jV0lyY3dKdXBEeEVXT1Vab2RoRHZBU0lsUWJSN3VTMA?oc=5"
+      "publicadoEm": "2026-12-22T16:47:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWldtaVpnejhfeU5iN2toLW1DZkFrb05MYzJmMno1VzdtbGNEYTE2cldsaDhmazJPelJ6NlpYYzVFTG5FeVdoQWd5QXdHblIzZ1pYLWN6RnBWckVwWG1TZWZLYUFlS3NtQ3BCcVp4WGZpRVJ5alVfVFpHR2ZwWFBTb0lIblZ1bERtaHlxcU5xNVFrVVJtdmdRUndnYTcyN1hKVU96czFIbEFBSE8tWVdTemhGNUJOcVk?oc=5"
     },
     {
-      "titulo": "Endividamento e influência do El Niño devem pesar na agricultura brasileira em 2027",
+      "titulo": "MUDANÇA CLIMÁTICA | O atual episódio de El Niño, que se aproxima de seu pico, continuará \"muito intenso\" de janeiro a março, mas deve perder força de maneira gradual, informou a ONU nesta terça-feira. 📲Leia mais na #Folha: folha.com/ambiente 🎦TV",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SBA1",
+      "fonte": "INSTAGRAM",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-22T12:11:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjRNT0NCZHZjY18wSGR6UU1SYjdSV0dtMng5eEV5ZHpkWElFc3J3dkw3d2ZhdVJxYVo5clFFSkFUak9HNjZkRnJ3TUQzaGZSS1VublV0XzlZWFNFamJXVTdoRFdtZDI2dE5TZWRxZGxlRlZMVHBuNTVza2J1aXl6bHdnV3VDS1RZMkNNeGF3TVVKUXhhTklva1ZZbmlEa0dDRFVDNGJFaS12ZE9qX2dIanF2S0dTenRoQ211VzJvZGk?oc=5"
+      "publicadoEm": "2026-12-22T20:12:18+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IRUwwM1hjUm81VmgtZ2dTNTQ4VG9UUDZtNXM1ejZyNUJQWHFJRGJxOUE4RUtHNkdEMTVPODZuSFp2ZjdwdjVPTXdEa3ZXYllhNkxQbVZB?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "RIO VERDE",
-    "uf": "GO",
-    "valor": 18,
-    "seta": "↓",
-    "status": "SOJA · MILHO"
+    "cidade": "BALSAS",
+    "uf": "MA",
+    "valor": 37,
+    "seta": "↑",
+    "status": "SOJA"
   }
 }
