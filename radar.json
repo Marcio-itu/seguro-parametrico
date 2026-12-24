@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-24T00:58:55.930202+00:00",
+  "atualizado_em": "2026-12-24T15:59:02.856829+00:00",
   "noticias": [
     {
-      "titulo": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño.",
+      "titulo": "Carga de energia no Brasil deve crescer 8,1% em janeiro sob efeito do El Niño, prevê ONS",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "BLOG DO JAIME",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-23T15:15:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzFiNi1jTFcxT0ZIcDV6M3pTYzNyMVViQWJCWkEya2lLTW5qNFVrZ0dUS3VlN2wzZFlPQ3Z5UzgwVTNxM0szRFJkSFgxemlJR2FudTZsbWJtNjZNWk4xeWN0ZXZvbmZIVjBTaGZmTngxZ2I5X3dPTjc4Wi1fQU1OT2FuT3dkUzh4YmtkRlJYeENCdk5Uc0huZmwtb0V1Si1QcnFWSVJlVHY?oc=5"
+      "fonte": "NOTÍCIAS AGRÍCOLAS",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-23T15:27:29+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRG82REdnMHI4NmtPWEFWOXZrMVV0VkdhUGRlbG1PNUJneFdRbjltb0hWMVlLWmtIb3ZjSEMwR18wUFB5UzBHM3BCMksxc3piZnM1R2Q0M2ZWUk5qTlI3ajZYb0d4dUVyYk5TZHBIMURmUjJaWXVLTDdudTh5VXotX3lRTEJJdHdwR09aSm00c2dYUDM4TE1VNWdZVkhvczFEWUtTVzg3RlUzVVRqR1U5NTJIRlN5aHlKVDZld0d2alk5YU15YmpOY1Y0TXRFQkZ4YnZMdXQ3bkpFNHJySGlnWlV1SlNGQUJpVVEySXRR0gHzAUFVX3lxTE1FWlU1M1pDZ0llX1FJX3pkdHA3U1poU3VFcHRLY1BScmFSMHQyZzRESW9Jc19EUW1GNXNSM1JOMjQ1VW5jd0RlSlFHTXpmbUZVdTBVYlVobWNUWHlRMGZxTk9nSTZWM3ZVRE9zLXQxblA4MG1WNlVjbUhhZ3FaT19yRkVJck5IRWN3b2w5ekxXaG9LX3I1S3hlVk9vVTBMMXgyemhYR1AwRUlERXRVQUxraU9ybHhsMFBLUmZfZ1dTejNVYzRKZTFZNTg1QmVaU1pTMXN5dVF4ZzkxTThCb0R5MGd6X3BGWFZQVFd6eWZUb1AwZw?oc=5"
     },
     {
-      "titulo": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
+      "titulo": "BRASILIANAS | Brasília moderniza centro meteorológico para ampliar vigilância sobre o El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "UN NEWS",
+      "fonte": "WWW.CORREIODAMANHA.COM.BR",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-23T05:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxVEphLWpGWXVZU0Q2dlU1eTVIVkhkY2JmSGNqSncwOExxRnpMUC1aZUtxZHJaaWVFbU9xbHdnTWNmRXI3eUk2czlHZVNGYmUtVi1pR1lmdw?oc=5"
+      "publicadoEm": "2026-12-23T21:18:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQajZYaXJVS0hUX3RWTWJ6NExJV1dJMVRLOGthLVhSNjNhRHVWazFZa29PNmUtczFUVUV5RXpuSFAtem93blpIZXpZeDZyMlhBLWoybFpMYVBhOGQtT2ttelk1T2FySm9QaXQtRmJQXy1UeTVFVnZrRlJpQ0tJZUdidXBtZnRsY0NRcDlEUUNBODVTa0l5c1pMeFo0S1hPNFZfQUpWdzlfZ2R2RVl5ZlppRVVvTVlDZ2hlN0pnYWFaRXhmSVhKUDQzaHpLTl9IQi1icWFtS19uaThwN09PU2ViX1NMV3F4eGdXQnFmekpzaE1IbGRxNnJOTFdNOWg?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "L.E. MAGALHÃES",
-    "uf": "BA",
-    "valor": 57,
+    "cidade": "SERTÃOZINHO",
+    "uf": "SP",
+    "valor": 59,
     "seta": "↓",
-    "status": "SOJA"
+    "status": "CANA"
   }
 }
