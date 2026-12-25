@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-25T00:56:39.322893+00:00",
+  "atualizado_em": "2026-12-25T16:03:12.060622+00:00",
   "noticias": [
     {
-      "titulo": "El Niño deve permanecer intenso até março e pode encarecer alimentos no Brasil",
+      "titulo": "El Niño provoca chuva recorde em Mato Grosso do Sul e deixa 42 municípios em emergência",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "TIMES BRASIL | CNBC",
+      "fonte": "O PRESENTE RURAL",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-22T13:24:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUNyc0FLLUJ6RG5seVN0amFkYVJ4Snp3NXVLSlN4a1NEbFdXTmFGaVJGZHR4a1lxNC1sZWRzS2xhQVhmMElwdGgzSFRYdnp0V1N0cGdVVkQ2ZXVfV1VWRlVTMkd6VG9YWDlHc0NtNF9YaHlNODRad3ZMVUgwWnJ0ck5uOTQ3d0d1WkpqcHlabDdwWWxDS2hoNEZDWjBqRjltWXBvcjBhSjd0a1dXM3UyN05yTjQ3RzVDNGVzUWNTb0xQWS12akVkQlpTWQ?oc=5"
+      "publicadoEm": "2026-12-24T16:02:22+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaFV1Rmc4LVR0eWFnYWVNWDg5Y0FvWlN6dzhlRHBvTEllOHZFTDlsOHM0NWdBM0N2Si1MWWpzYVhVMTh0N2VTdkZvbG1qYWgtU1hkNVZHdUJqWlZGakswMWtvLXNubzVPRHRjQmdUVFdyQUtjbHlSc3d0UVJyMk5UZWliR253Y2o1U0s2OHZnMUZ0a0xGaEpyczVCUEd0QTJwS3Rab0t5c3VsNFZrQmFPRW5Ya0pwNldRZHc?oc=5"
     },
     {
-      "titulo": "Chuva se concentra no Rio Grande do Sul, e alívio para o Matopiba só vem em janeiro",
+      "titulo": "El Niño mata 61 no Peru e agrava seca na Amazônia brasileira",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "THE AGRIBIZ",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-22T18:58:55+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDNtaktSZWo0ZTdJc2doWWhSekxucldnWE1fd21DZW95d3dLSlRNRjJzZ01DeUtqangyMUw0bUJTclJJWjJzaW9DQUtsVTZZYnUwRDlEYk5YeFh3X0tCS2lVQ05YcmhsQTg5alowWUk2REM0a1RSU0hYc3NTME9aTWZnc3Nxd3kwSmRTZGZiRUJ2RmltRGw5Y2hXRGFXRFNfVE5VaTdfN1dwMkg0cGdfc3hTeXpockVoMkN5QzVuYw?oc=5"
+      "fonte": "TV SIM BRASIL",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-25T01:45:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmZiY0JYWlhkNm1jaWY3ZHhwT0cycktyaHBkOFg0V0NDY2FJMHczaXRFVkFTcHM1M0dHd1VVX2lVeExaWFJGc3I1Y09fcWdOQV92RE9tcV9HN0VldERDRk1RYjZmRlRSU0dmVXpnc0t1SmJHV0QyNUR6VlBvT0hEYkpGZm9FNU9PUzliYjhyc3c4VTVnbzA3LXNnY0w1dHQybkZ0VDI5SER5VU40c19LRA?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "BALSAS",
-    "uf": "MA",
-    "valor": 56,
-    "seta": "↑",
-    "status": "SOJA"
+    "cidade": "CRISTALINA",
+    "uf": "GO",
+    "valor": 0,
+    "seta": "↓",
+    "status": "ALERTA SECA"
   }
 }
