@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-25T16:03:12.060622+00:00",
+  "atualizado_em": "2026-12-26T00:43:45.934187+00:00",
   "noticias": [
     {
-      "titulo": "El Niño provoca chuva recorde em Mato Grosso do Sul e deixa 42 municípios em emergência",
+      "titulo": "Sabia? El Niño, fenômeno que levou MS a extremos climáticos, tem origem ligada ao Natal",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "O PRESENTE RURAL",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-24T16:02:22+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaFV1Rmc4LVR0eWFnYWVNWDg5Y0FvWlN6dzhlRHBvTEllOHZFTDlsOHM0NWdBM0N2Si1MWWpzYVhVMTh0N2VTdkZvbG1qYWgtU1hkNVZHdUJqWlZGakswMWtvLXNubzVPRHRjQmdUVFdyQUtjbHlSc3d0UVJyMk5UZWliR253Y2o1U0s2OHZnMUZ0a0xGaEpyczVCUEd0QTJwS3Rab0t5c3VsNFZrQmFPRW5Ya0pwNldRZHc?oc=5"
+      "fonte": "MIDIAMAX",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-25T12:46:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ2h5djE4TXNNWi12V0p6TkpxcnJuMWJ5NVVOSVhWS3p5T0N2d0UyY3BoX21aTW9vUWIxMHJMUGpZdEoxWmE1cmtyekxaS1ZBQ2pTM09rZjdDcnYxSHk2eXpZWGZYQTJQOTJ6eGFocEFmTldJbTlCLUEyQ3AzSE5UdU1TWDh1RFd4Rnd1OERUOThBeFlvYjBYV2xxZkFzTDNaOF9WRm5GMVY0Wml5WXFlQlFpeThqZw?oc=5"
     },
     {
-      "titulo": "El Niño mata 61 no Peru e agrava seca na Amazônia brasileira",
+      "titulo": "Por que algumas cidades parecem mais quentes que outras? Entenda o calor que quebra recordes em meio ao El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "TV SIM BRASIL",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-25T01:45:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmZiY0JYWlhkNm1jaWY3ZHhwT0cycktyaHBkOFg0V0NDY2FJMHczaXRFVkFTcHM1M0dHd1VVX2lVeExaWFJGc3I1Y09fcWdOQV92RE9tcV9HN0VldERDRk1RYjZmRlRSU0dmVXpnc0t1SmJHV0QyNUR6VlBvT0hEYkpGZm9FNU9PUzliYjhyc3c4VTVnbzA3LXNnY0w1dHQybkZ0VDI5SER5VU40c19LRA?oc=5"
+      "fonte": "CNN BRASIL",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-24T06:44:54+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFhQbW9rQXJ6T2NvRnFTc3dsdjVnaW5PR2NRSm1wZU0zMDJaTGhpYVVhenBvdlV0Qkx1ZUYzdjNSLWNJTWIteHQ3X1dXS01jRmtyenV6cW9SclBFMGtWWmdJUGlzbXpxT1ZEN1lwWmFKU3dwN2ZmWjV4Sy1GOGlGNzlqb3ZiZVlWakwzSUVIYjFDMTYyYTBQNktKaTN4TU5VWUdjcUtoWVZYOVNfTGFzMm9kTnRuSHlMZ1lXOTljOTVsVzNhRUZndkdDaEhKR0FrYkxrOENBbzd0RWo4bHo1ajVvNFpON3BHTkJxNQ?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "CRISTALINA",
-    "uf": "GO",
-    "valor": 0,
+    "cidade": "UBERLÂNDIA",
+    "uf": "MG",
+    "valor": 35,
     "seta": "↓",
-    "status": "ALERTA SECA"
+    "status": "SOJA · MILHO · CANA"
   }
 }
