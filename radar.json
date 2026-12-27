@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-26T15:23:45.629000+00:00",
+  "atualizado_em": "2026-12-27T00:12:47.325342+00:00",
   "noticias": [
     {
-      "titulo": "Retrospectiva 2026: ano foi marcado por desastres climáticos",
+      "titulo": "Como o super El Niño castiga o semiárido com chuva e seca ao mesmo tempo",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "TV BRASIL |",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-24T22:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzlSWk5wRGkxMHhGSTluSjNyWXV6T3Q0cEVOcFVqbU1QVXpnUTNwWVIwVkFINEtuR1duMTh6SDdOOFIxb0ZDUXJEdEZidjEwYVFUY2Z4Vk1SLXcweC1UNmR0M29HSENPNkx3YUdscmp3dVZrQjJqMERtRzBjdXZLM2hHU1cwRXFzVTVuREFJVnY3d19iRDFkWHl5MldyLXNZX21hc2RUZ0cydlgwREphcw?oc=5"
+      "fonte": "ESTADO DE MINAS",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-26T05:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFplZk9ZV1JoM0NZRzJIWmF5VG9jeGlJYWJoY1c5R196b1YtZzM2X3ZkNlB1dEl5a2tPbDJ5OVc2Y29OZUxIdWhuMDNMTjdpc0lpWDZVSkljUm5EX2E3Y180OGJmT0Q3OWRsbEVsV0s4dHdpSF96QjByVkpFcXZEQ3hYdzlLQUY0a1kweUhMdGk3bTRhY29FYmhUR0kwYXNqZWRmYThQSDVPMWFRMV80a3FqUHkyaGpKRmZiSUItY9IBxAFBVV95cUxNcmpSY2RRWlVSa0xtc1poaFNLREZwVFRVd1VlWl94U0RZQ3VBaWgwZXZ1a19TLXEwZXdKWkxENUU2ZjhoX3pDZHRtUWxLUFotejEzQlREczNOUW43WmIwT1V2ZTJJSGZxQXJjM1hNaXZJYjBIcXlsb0l4cENyRGpuclV5M2ZkVU44aVFzZExOLTNWclJuQ2oyREQ5QjZLSXVLb3ZDaV9nMk55eHh1WnhSRVdXV2NCaVQtM2NNSHU2VnBxc2ZM?oc=5"
     },
     {
-      "titulo": "OMM prevê pico do El Niño em janeiro e efeitos sobre o clima mundial ao longo de 2027",
+      "titulo": "El Niño intenso deve marcar início de 2027 com calor acima de 40°C",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "AGORA RN",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-24T18:35:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uaTlPNkFxczNrQnhGWUYxNUdHRE9ZZlNPLTdaNTI1Smk4V0ZWdVNxcGcyS2t6N1lyWTM4Y3o3S1RZaFBVekVXUVZjV1lpY3RZcVNyeU1ndE1DeF9saW9vbENscFgxd21yeTBj?oc=5"
+      "fonte": "CANAL RURAL",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-26T14:34:47+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDRSc05VZTh3TkF4OEZmMWNLUlRrM3VSMHJWTWdsYTc1d1BNbkJlMUF6Vk5WN1BsbTlkMnFTSTcxbV9JSTJCUDhqTWJNLXdEU212VktxMFQ4elVqejRMeVVlSlRHVUs2YkRhczNnYmpFN1ZOWnlEWGdsdEZKV29FcnNMQllSUkwwQnNRU0p4aFM3Y0ZTMEZuNXVmSkpEZ04xbTdUU2NSeEJRWmtvcTlpUURvRkE?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "RIO VERDE",
-    "uf": "GO",
-    "valor": 16,
+    "cidade": "RIBEIRÃO PRETO",
+    "uf": "SP",
+    "valor": 0,
     "seta": "↑",
-    "status": "SOJA · MILHO"
+    "status": "ALERTA SECA"
   }
 }
