@@ -1,26 +1,26 @@
 {
-  "atualizado_em": "2026-12-27T00:12:47.325342+00:00",
+  "atualizado_em": "2026-12-27T15:46:24.751673+00:00",
   "noticias": [
     {
-      "titulo": "Como o super El Niño castiga o semiárido com chuva e seca ao mesmo tempo",
+      "titulo": "El Niño ameaça agravar seca e desafia segurança hídrica no estado",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "ESTADO DE MINAS",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-26T05:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFplZk9ZV1JoM0NZRzJIWmF5VG9jeGlJYWJoY1c5R196b1YtZzM2X3ZkNlB1dEl5a2tPbDJ5OVc2Y29OZUxIdWhuMDNMTjdpc0lpWDZVSkljUm5EX2E3Y180OGJmT0Q3OWRsbEVsV0s4dHdpSF96QjByVkpFcXZEQ3hYdzlLQUY0a1kweUhMdGk3bTRhY29FYmhUR0kwYXNqZWRmYThQSDVPMWFRMV80a3FqUHkyaGpKRmZiSUItY9IBxAFBVV95cUxNcmpSY2RRWlVSa0xtc1poaFNLREZwVFRVd1VlWl94U0RZQ3VBaWgwZXZ1a19TLXEwZXdKWkxENUU2ZjhoX3pDZHRtUWxLUFotejEzQlREczNOUW43WmIwT1V2ZTJJSGZxQXJjM1hNaXZJYjBIcXlsb0l4cENyRGpuclV5M2ZkVU44aVFzZExOLTNWclJuQ2oyREQ5QjZLSXVLb3ZDaV9nMk55eHh1WnhSRVdXV2NCaVQtM2NNSHU2VnBxc2ZM?oc=5"
+      "fonte": "TRIBUNA DO NORTE",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-26T15:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUNVd3ZFNmNwNVJuLUJ1NnFZZnFoNENycTdrakEzMjRDaVJheEtoN3Q4czRfOHJVdlFPaHRTZlduamVEdm8wU0NhNWFMOWg0M2NmLXlnUUpybV9fbzhQbzZsZnpwb2piek81cS1IQUd0ZWc2LW5NSkRnVWNDM0JtMGRpOWtfSTNveElUeXVoaldud0dTa3hwLTNadlBhSXFwSHpfamM5Q3Nxa1c5WkMwenJTSFNNcEk?oc=5"
     },
     {
-      "titulo": "El Niño intenso deve marcar início de 2027 com calor acima de 40°C",
+      "titulo": "El Niño mata mais de 200 na América Latina e já custa R$ 19 bi ao Brasil",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "CANAL RURAL",
-      "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-26T14:34:47+00:00",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDRSc05VZTh3TkF4OEZmMWNLUlRrM3VSMHJWTWdsYTc1d1BNbkJlMUF6Vk5WN1BsbTlkMnFTSTcxbV9JSTJCUDhqTWJNLXdEU212VktxMFQ4elVqejRMeVVlSlRHVUs2YkRhczNnYmpFN1ZOWnlEWGdsdEZKV29FcnNMQllSUkwwQnNRU0p4aFM3Y0ZTMEZuNXVmSkpEZ04xbTdUU2NSeEJRWmtvcTlpUURvRkE?oc=5"
+      "fonte": "TV SIM BRASIL",
+      "rotuloData": "ONTEM",
+      "publicadoEm": "2026-12-26T19:12:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0FhQ25iOFhvQkREZFY5MUs4UkJQU2pqTmlpcjExWVp0ZTRoWXNJUnNrYWxPZ3ZuNjI0b2I5Rlg4TFd4aXRaS2Z6OTVQcGNvNjlvWFJTelNMRWNrREtPYlVYSHhFYWFXQnZaeWNvb3BfdTF2Ml9PNUdDSXFfTmtqVkJuQVY4cDE4SndlNFhhdWw5RWtsV0dJM0l2N2VTLXl0Z1VnbjMtdTkxUlVBRWZWR2ZXRHc?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "RIBEIRÃO PRETO",
-    "uf": "SP",
+    "cidade": "CRISTALINA",
+    "uf": "GO",
     "valor": 0,
     "seta": "↑",
     "status": "ALERTA SECA"
