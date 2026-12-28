@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-28T00:23:09.491775+00:00",
+  "atualizado_em": "2026-12-28T19:32:50.594524+00:00",
   "noticias": [
     {
-      "titulo": "Crise do El Niño une seca extrema e cheias na América Latina",
+      "titulo": "El Niño pode comprometer calendário agrícola de Mato Grosso",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "O CAFEZINHO",
+      "fonte": "VG NOTÍCIAS",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-27T11:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWRaNGNERm1hcFdIcUxVN1duelVSbmNHa1B5cElFa2hZZlh5VVlaYUlqX2locjRmeDZDZ0s2TVk2clhPVzZHNGp6NTF0MlJaR0RaUE1RcE1hWFFIMC1GazdYRjJmYWJhaTNIMkdHS0dVaVg2U2dyMGY0UElMZXU1VzdPNWJTZ1k2S3BqM2Q5alFoLVVmV2RsOUtFVU43Y0xR0gGmAUFVX3lxTE15T1ZpSlpLTExDRzZEN3JnNGNXRERmemlRZnQyWGtnZFJkM3FqOF9XRGtLZWM1UzJVcm1GWFRxSW1MQTV0YnpTV1hfcWlPS01KYUo1YVRhcjdtQ1N4REJCVjFpbFNOby00QzNQV3RHNFRFb1dKVlBHdHBMWThaRGNjclVBcEczY21vV2hYU1lYdzhYYnZFWDEyUTNielBLVWctMXE2UFE?oc=5"
+      "publicadoEm": "2026-12-28T12:27:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlBqcnNLSlM5YnpQLU5tenpmblY1MTZLVWItSFQ3amdPZzlKLVl3cmlWdUVDNmduUFR4Uy1VeUIxVUxBSTY4dTdSWkw1dHFRR3QwR2lic1VhVEhVSmlYbTFzRXJRZkd0ZUtoZ3hJd2xnRUVMQ0pYd2lLMHp0RC1oSWFDLVQ3YW9Ld19MX2txdXlaaUlqTWh0UTdLaHM4YTJZR2c2djhwR3I?oc=5"
     },
     {
-      "titulo": "El Niño deve elevar riscos de enchentes, prejuízos agrícolas e dengue no Paraná em 2027",
+      "titulo": "São Paulo registra o Natal mais quente da história devido ao El Niño",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "GAZETA DO PARANÁ",
+      "fonte": "CARTACAPITAL",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-26T17:30:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObll6UjMwUEs4dWp4UWE3MEJwQnExWUpOY2Y4OFhYZkxuWmNDWGdOaGVjbTgtaHZpMlFKa3FWVnFIZTlkY3hUUFpxRVhTM1JITDY3WGc2WTRna051a3F2dnRXSXMyV1RLVlppenYzMjhrTDFhU0FTR0JLcFZleFAzVlU3TEpmcXJWODBKOHZXemZYMTZpOWtFRW05TFJDc1k2RmdaMmdtZnpfQjM1ckpLVnZwYXg0VngtLUJjZ2RmcnE3Zw?oc=5"
+      "publicadoEm": "2026-12-26T12:05:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkdsZ3pPbE5ILVUydTVoaWMzRTY0RnBXLUZVSjBNemVzUGtiekxCa1BLazVhU3N1UXp1ZW1YOUdYS0g1M0pHT3ZTcERPRmpyNWhSRnpCd1dMSnNpOVFlQmh6UzM5T3dsN1lEY1cxdnFfVEU5bjFjVmxFdEsxRU0waXNZQzljYk1uQy1iQUFIRHdENEh4Rkwtd0sxLTZES1p6OXlrX290bWpRNWs?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SERTÃOZINHO",
-    "uf": "SP",
+    "cidade": "PALOTINA",
+    "uf": "PR",
     "valor": 67,
     "seta": "↓",
-    "status": "CANA"
+    "status": "MILHO · SOJA"
   }
 }
