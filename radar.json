@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2026-12-29T16:51:55.199765+00:00",
+  "atualizado_em": "2026-12-30T01:43:13.272363+00:00",
   "noticias": [
     {
-      "titulo": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
+      "titulo": "El Niño terá pico excepcional de +3,7°C em janeiro; veja a previsão de chuva e temperatura",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SUPERINTERESSANTE",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-28T12:00:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMTF1SGFTMHhMT0tpUFkyZGVOQUJzbk1lbHp2Y1FJOFBNUlY1VThTWjZpcWhsaUxHRzVlOW50ZF9mdTdvcnUwUVFSQW1DbnQtQXRPZkpDRnVSY09HTVRwWEx6ME5aX0V6QzNkT3hJclBLQ1hNNzlqRlZuMVp6XzBVUUtMaHNkRm1OS2U2RUgyelVDMDFKLWxQYW83UW1oUGE4dUpEdVlrNmc2Yl9HUkFSWjNDRFFYUFdlVWJpXzVKR3ItTlowUEwwRXJuWjBablVSYlpN?oc=5"
+      "fonte": "TEMPO.COM",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2026-12-29T12:06:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT09CQmtQNnp3ei1kWEtvQWFrRTlKaTNfcXpWNGIxOGZoZ3B0U0toLVphVlRaQzZJSlRMWUJGeFpjWmdiZ2l0NFZwc214WFFMUWhoaTdsQ0xfNjdwd1MtdDR2Q2hRVUYxazhscjd6T3dINFllekwxTWs5RUc4SWM2djdVRUZRM0xITFN1OXFYZjRrd2JOUUlrLXJqWmVEUm96X3BkNW1HTG9tQmdLaWZnN2hzdkwwUEl5bnlyTUotUTduTEVXNWdkZzlVanIzeU9kQ0FvNTJn?oc=5"
     },
     {
-      "titulo": "El Niño deve intensificar calor e temporais em Mato Grosso do Sul até março",
+      "titulo": "Chuvas no Sul e seca no Matopiba derrubam projeção da safra de soja 2026/2027",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "CAPITAL NEWS",
+      "fonte": "BPMONEY",
       "rotuloData": "HOJE",
-      "publicadoEm": "2026-12-28T22:25:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOHRQUnJfdk1mUTEyLXNyeFR1ODE2OUJCMjB1UDYwcUVaZFFoZTVsVlFRQ3lpb2J0a1BsQldQbEFtNm8ycTBYZDlFY19UUTRtWWFxNGoxaUxzV1RDS3p6OHVVcWN1aFhWb19ZZ3MyaFZkVDFnY0M4bkVYb2xJLUxiX2ZrRFNoN0cwbGkxdmFDcXRIa3NkckVNT1JpUnR2UjUwX3dqaVlPa3JPR2pVQ1pDM1FBRWJ0UVVoTzQ5QnVSYTZYUWNBRU50STF1MmsxR2pKNkhR?oc=5"
+      "publicadoEm": "2026-12-29T16:53:32+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcllKTnR1eW5XMkxMT0wySDhuMFkzZ2t6LWQwajF5ZHJ4WWp6UFhkZUpxOFNFdkVGa2hjekJxdmRrSXo2elpFU3hoYmRrQ1lMQm1DeXl2QjJDY0hkWGlPTHFDYVVZQkQ3NXplRThLREJYU1EzeUticHlkUWRlWk83dEFmTDlSV0lSd1E?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "UBERLÂNDIA",
-    "uf": "MG",
-    "valor": 18,
+    "cidade": "SAPEZAL",
+    "uf": "MT",
+    "valor": 65,
     "seta": "↓",
-    "status": "SOJA · MILHO · CANA"
+    "status": "SOJA · MILHO"
   }
 }
