@@ -1,28 +1,22 @@
 {
-  "atualizado_em": "2026-12-31T01:24:00.662980+00:00",
+  "atualizado_em": "2026-12-31T16:51:25.431335+00:00",
   "noticias": [
     {
-      "titulo": "Indústria de ar-condicionado se prepara para duplo efeito do El Niño",
+      "titulo": "El Niño perde força até maio; La Niña tem 50% de chance",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "ESTADÃO",
+      "fonte": "DIÁRIO DO SUDOESTE",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-29T00:59:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmQ4OTVXY0I5SThKNzRXX0xjbTE2aGdYelFzR1ZFbl9jSEhHX3pBSlJFcTgtQnR5eEhBa0FCUUNnQkk5MUIzbU5GaWNIblB0WG4xNnMxQmJybF8zRXB2UnVPcWRIR1MwZUN0N1JBa0xHUkp3SlFHSHpzMFltc0llM0pIUElXdGVaRk91OVF3TDQyYk8ybWhRRW9ESm8xekVwa195cjZ2Nkg3RUZXb2FKWVhTNlBfS2Z4RGhlSm130gHDAUFVX3lxTE8wS19feGpBRks5RTZmWWE1cXFwQ2hGaDdrNk8zNzNER044Q2FpSS00ZE9SS3ZIcVhQLUo3MTlfaC1hOXA3X0o1cmpHSlpORUQ3cVpVZFZOc1B5MGRlelY1V2N0WlVoblRwaFZ6dTJ0c0cxUG5tYlZTem1BU1U2NmFDeldidzFSX1I4X2xVdkR4V09URDdDdVBLdnRIRkplcl9hZXYwa1M5bWtiZHludkxtOFhLcEkyWEk5QUtadUU3Z3hnVQ?oc=5"
+      "publicadoEm": "2026-12-30T00:37:26+00:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRF9ORnlLQjZBaWI3WGticVhfVVNPRnZOTVUxUVVPd0dUbFRQMkcxMHFUU2k2WnhHdEFDSGZub1lVVVFPcEhGWGZjd0sxdTh4UnpjS2dxRXBlWVZHaUQwRDNmU3pOZW9TZUJBVGxWMC1NbXIwWWFONHJVYWxGbUdWQnRJS0NQLWlEZVc3Wlg3dw?oc=5"
     },
     {
-      "titulo": "El Niño muito forte ameaça safra 2026/27 e exige atenção à fertilidade do solo e ao manejo das lavouras",
+      "titulo": "Calor de 40°C e chuva volumosa marcam Super El Niño \"mais forte em mil anos\"",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "PORTAL DO AGRONEGÓCIO",
+      "fonte": "WWW.ABCMAIS.COM",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-29T11:30:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYURqN19velZOVGpiMG5HME5zb3RKUHpaRGVQU0pqOXZJc0w3T19meHlZbzRTWDI1V1I2MnQ4cHIxQTFFTTdINWlXRVdlWnZpTWlGUzdxRUdpNzZ3YXNwVjZWTlAtYnlLWEUtRUZwSURLUEpCa3BiZ2xOS2ZQT1dBNkFrNDdUeU45TmNyTXNvY0hmYmdJeVkxc043bzF1N1A1TEgtMW44cjJrbjdJRzdkZUZXVjhYU0RrZFhmVFlBWmdTRmw0NmYyUjhKaHh3YV9KUmhRZ1lRdTN3YTJhWDhqVFRDdW5VNVQzRFkwZVlDQTdtdTFhdXQzQ05VOWRQTEk?oc=5"
+      "publicadoEm": "2026-12-30T15:33:23+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0xIR2MtTm5rZm8wVFZBSTRxRW0wa0ZmbVAtZVk4QzgwS0c3MmM0TnVFMFhsLUZ2VG9QM08xVWI0czZWN1Z2WUVMNUprelBCRHJqa1htZ1BUVDFwTmRZMDd5ZXUwN19OYmpETnVlYUdoNVBhRUhZMkV3NHV0cnJwd2RCRUpmS3JzU1ZqTFB5eFFuTkZvZW5jNVBEbElTdzY1a081Vlhtdw?oc=5"
     }
   ],
-  "chuva": {
-    "cidade": "CASCAVEL",
-    "uf": "PR",
-    "valor": 69,
-    "seta": "↑",
-    "status": "SOJA · MILHO"
-  }
+  "chuva": null
 }
