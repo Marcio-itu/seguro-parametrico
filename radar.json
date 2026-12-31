@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T16:40:17.373985+00:00",
+  "atualizado_em": "2026-12-31T01:24:00.662980+00:00",
   "noticias": [
     {
       "titulo": "Indústria de ar-condicionado se prepara para duplo efeito do El Niño",
@@ -10,19 +10,19 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmQ4OTVXY0I5SThKNzRXX0xjbTE2aGdYelFzR1ZFbl9jSEhHX3pBSlJFcTgtQnR5eEhBa0FCUUNnQkk5MUIzbU5GaWNIblB0WG4xNnMxQmJybF8zRXB2UnVPcWRIR1MwZUN0N1JBa0xHUkp3SlFHSHpzMFltc0llM0pIUElXdGVaRk91OVF3TDQyYk8ybWhRRW9ESm8xekVwa195cjZ2Nkg3RUZXb2FKWVhTNlBfS2Z4RGhlSm130gHDAUFVX3lxTE8wS19feGpBRks5RTZmWWE1cXFwQ2hGaDdrNk8zNzNER044Q2FpSS00ZE9SS3ZIcVhQLUo3MTlfaC1hOXA3X0o1cmpHSlpORUQ3cVpVZFZOc1B5MGRlelY1V2N0WlVoblRwaFZ6dTJ0c0cxUG5tYlZTem1BU1U2NmFDeldidzFSX1I4X2xVdkR4V09URDdDdVBLdnRIRkplcl9hZXYwa1M5bWtiZHludkxtOFhLcEkyWEk5QUtadUU3Z3hnVQ?oc=5"
     },
     {
-      "titulo": "Governo decreta situação de emergência por estiagem em 90 municípios de Pernambuco",
+      "titulo": "El Niño muito forte ameaça safra 2026/27 e exige atenção à fertilidade do solo e ao manejo das lavouras",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "G1",
+      "fonte": "PORTAL DO AGRONEGÓCIO",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-29T12:47:06+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMTFnbjhQYWVraFMzODBlS2Z4RVAyeUY4T1F2YjBYRHdWLXpFOU93SnlaT3RpZzhzVGUyRW00OFR6ZzUzT3M0d2JkSGVQQWlETFY0eURoemhmTmI0dFRJSGlSOGZKVGRYMUZ6TUlVZXZLbHdLSkQtakE4ZEQ1LUxYZTBzTGgtQWZZTzBONDlVOVJMZ3F3aHVHZVJ1YkxBMmFoc1dfV0dtTm9Talh1R3NlUFFORlZhX3JFdDBuN0NlQThIb1htTTkyRmxFcWVTaW1OSTNZQ2hGc0UyQ2pkUTVJ0gHuAUFVX3lxTFAwWk5RXy1oWjNTSExPenRYR2NFT2l1ZzB1YzFJS0V6bTF3My1DTWNtTE12Si1wQ1FKVW9pTHZzeTVnUTh5YzJEQzFHd2xlYkNxSUJyQk91Z05KaVdTYjZibko3ZjZuZGpTN0kzaVZVRjMxUlZiYkFvWEJRaW5icGdpV3d2SUhhY1U2ZTlyUTVMOWhpanVlZElIS3FhTWd2X3V2LS1RZWQtWHZlZUxmZDYzODFKNHJ2eEJLdFBQSDdlUzZTYXozaW1qMnpvX3kyWGdadzNYMHN5OURHMWRFMUdTTlJhVDRaSGp2WjZZOHc?oc=5"
+      "publicadoEm": "2026-12-29T11:30:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYURqN19velZOVGpiMG5HME5zb3RKUHpaRGVQU0pqOXZJc0w3T19meHlZbzRTWDI1V1I2MnQ4cHIxQTFFTTdINWlXRVdlWnZpTWlGUzdxRUdpNzZ3YXNwVjZWTlAtYnlLWEUtRUZwSURLUEpCa3BiZ2xOS2ZQT1dBNkFrNDdUeU45TmNyTXNvY0hmYmdJeVkxc043bzF1N1A1TEgtMW44cjJrbjdJRzdkZUZXVjhYU0RrZFhmVFlBWmdTRmw0NmYyUjhKaHh3YV9KUmhRZ1lRdTN3YTJhWDhqVFRDdW5VNVQzRFkwZVlDQTdtdTFhdXQzQ05VOWRQTEk?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "SERTÃOZINHO",
-    "uf": "SP",
-    "valor": 0,
+    "cidade": "CASCAVEL",
+    "uf": "PR",
+    "valor": 69,
     "seta": "↑",
-    "status": "ALERTA SECA"
+    "status": "SOJA · MILHO"
   }
 }
