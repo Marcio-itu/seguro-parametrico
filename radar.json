@@ -1,22 +1,28 @@
 {
-  "atualizado_em": "2026-12-31T16:51:25.431335+00:00",
+  "atualizado_em": "2027-01-01T01:43:56.442675+00:00",
   "noticias": [
     {
-      "titulo": "El Niño perde força até maio; La Niña tem 50% de chance",
+      "titulo": "El Niño e La Niña: o que esperar do clima em 2027?",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "DIÁRIO DO SUDOESTE",
+      "fonte": "RÁDIO CLUBE DE CANOINHAS",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-30T00:37:26+00:00",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRF9ORnlLQjZBaWI3WGticVhfVVNPRnZOTVUxUVVPd0dUbFRQMkcxMHFUU2k2WnhHdEFDSGZub1lVVVFPcEhGWGZjd0sxdTh4UnpjS2dxRXBlWVZHaUQwRDNmU3pOZW9TZUJBVGxWMC1NbXIwWWFONHJVYWxGbUdWQnRJS0NQLWlEZVc3Wlg3dw?oc=5"
+      "publicadoEm": "2026-12-30T18:33:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUdha19oMHRkREhRNi1Vc3ExUUlQM2RZMmJGak5DNVRkekJHZ2ROaGhraHAydGREVTh4N2Z1T0FCYWZleENzclZRRE0wVzd1bEJQSnFlN2xmRmhxcGJqRUhtN2Uxd095VUc1c0ZMOGNoRlpzSU5iQ1EwU1U2cWk2QXlYRkxyNExrSVJMN0NYS1U?oc=5"
     },
     {
-      "titulo": "Calor de 40°C e chuva volumosa marcam Super El Niño \"mais forte em mil anos\"",
+      "titulo": "El Niño favorece agro gaúcho, que teme La Niña após período de \"neutralidade climática\"",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "WWW.ABCMAIS.COM",
+      "fonte": "GZH",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-30T15:33:23+00:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0xIR2MtTm5rZm8wVFZBSTRxRW0wa0ZmbVAtZVk4QzgwS0c3MmM0TnVFMFhsLUZ2VG9QM08xVWI0czZWN1Z2WUVMNUprelBCRHJqa1htZ1BUVDFwTmRZMDd5ZXUwN19OYmpETnVlYUdoNVBhRUhZMkV3NHV0cnJwd2RCRUpmS3JzU1ZqTFB5eFFuTkZvZW5jNVBEbElTdzY1a081Vlhtdw?oc=5"
+      "publicadoEm": "2026-12-29T16:51:18+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQnlJbGp2VEM4cUY3RUhpQm1mbjBpOHZKYkFUelFxMXVlb3o4eU84dTJ3QWM0TFRLWWJCb0ZWSjhXd3ZsTkVtWnAwMEROV09RVHZTc0xoczk5OUcwVlprSmY1UEJXYlRRSDV1Qk5qR05QMVhBcFJIVTlQb2NqMmo4U1NCc2JKUzJ0eTI5TERSdkEwRkxaVVQ1a3VVbFkwZ1p3WGV2cnBGdDBjWUJZZ1YwQ1FTeFFka0gwNXZlQm1Pb0lGVTVOYTYwMGdwMHFneFZSRjRhU01NbW95WDN5c0FFcUpTU1BPZS1XZGY1YmRXbldsS0VyMXJINjFMTHNvcktra3RjSVR0QlE4bVZGellETVlzQTQ2Zw?oc=5"
     }
   ],
-  "chuva": null
+  "chuva": {
+    "cidade": "PALOTINA",
+    "uf": "PR",
+    "valor": 98,
+    "seta": "↑",
+    "status": "ALERTA CHUVA"
+  }
 }
