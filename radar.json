@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2027-01-01T01:43:56.442675+00:00",
+  "atualizado_em": "2027-01-01T16:58:24.255191+00:00",
   "noticias": [
     {
-      "titulo": "El Niño e La Niña: o que esperar do clima em 2027?",
+      "titulo": "Enfraquecimento do El Niño e clima mais favorável podem impulsionar produção mundial de algodão em 2027",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "RÁDIO CLUBE DE CANOINHAS",
+      "fonte": "SAFRAS & MERCADO",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-30T18:33:19+00:00",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUdha19oMHRkREhRNi1Vc3ExUUlQM2RZMmJGak5DNVRkekJHZ2ROaGhraHAydGREVTh4N2Z1T0FCYWZleENzclZRRE0wVzd1bEJQSnFlN2xmRmhxcGJqRUhtN2Uxd095VUc1c0ZMOGNoRlpzSU5iQ1EwU1U2cWk2QXlYRkxyNExrSVJMN0NYS1U?oc=5"
+      "publicadoEm": "2026-12-30T15:14:42+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVo5UV9FUUFOalVxX3RzM0FKUHNlbWRkNWRIVXFDR2F2bmotczdCNlNFM1dWdHlHRHFsSlRPVGQzSnFDZmxQRVRWVXJrb195cUpQdVBxbU1iTUlyRzI3MXc0aHdzOVNYbUJfSXl6ODRtNzF4SHZROF9SRk1zWEMwVnpXd2xUQnZUU1lwb1lmUDc3M0VfeDhOSDcwazJPMVlKUi1lSG9uM1VMRURVRnpqX3huT0d4ZnBZYVZLdVJaQ0JBUUFD?oc=5"
     },
     {
-      "titulo": "El Niño favorece agro gaúcho, que teme La Niña após período de \"neutralidade climática\"",
+      "titulo": "El Niño mantém previsão de chuva acima da média em MS até março de 2027",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "GZH",
-      "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-29T16:51:18+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQnlJbGp2VEM4cUY3RUhpQm1mbjBpOHZKYkFUelFxMXVlb3o4eU84dTJ3QWM0TFRLWWJCb0ZWSjhXd3ZsTkVtWnAwMEROV09RVHZTc0xoczk5OUcwVlprSmY1UEJXYlRRSDV1Qk5qR05QMVhBcFJIVTlQb2NqMmo4U1NCc2JKUzJ0eTI5TERSdkEwRkxaVVQ1a3VVbFkwZ1p3WGV2cnBGdDBjWUJZZ1YwQ1FTeFFka0gwNXZlQm1Pb0lGVTVOYTYwMGdwMHFneFZSRjRhU01NbW95WDN5c0FFcUpTU1BPZS1XZGY1YmRXbldsS0VyMXJINjFMTHNvcktra3RjSVR0QlE4bVZGellETVlzQTQ2Zw?oc=5"
+      "fonte": "CAMPO GRANDE NEWS",
+      "rotuloData": "HOJE",
+      "publicadoEm": "2027-01-01T01:25:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFdqa2RsdkxVYmRtVzdiWU5hY3lrZWVkUHd2VlJ1VGtrWDN1UF93Wld1TjBLRUNhTTF4SmFkcHJKemRnZnNLSzBweHYwX29MNHNGYldzYVZBRDg5QnZPbFRYU2dRT2FQRDJKTllzOHczdklTaF8xYlN4OXRyZ0ZudTdiZGZUdzYxMmZLdU9GMEYtbFpKNmpWR2h2TUd2b0JuOUhFUDdzenIxaVd0UWJBSExsdFNfQ3hXUFFfVA?oc=5"
     }
   ],
   "chuva": {
-    "cidade": "PALOTINA",
-    "uf": "PR",
-    "valor": 98,
+    "cidade": "UBERLÂNDIA",
+    "uf": "MG",
+    "valor": 26,
     "seta": "↑",
-    "status": "ALERTA CHUVA"
+    "status": "SOJA · MILHO · CANA"
   }
 }
