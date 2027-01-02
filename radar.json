@@ -1,28 +1,28 @@
 {
-  "atualizado_em": "2027-01-01T16:58:24.255191+00:00",
+  "atualizado_em": "2027-01-02T01:44:51.907157+00:00",
   "noticias": [
     {
-      "titulo": "Enfraquecimento do El Niño e clima mais favorável podem impulsionar produção mundial de algodão em 2027",
+      "titulo": "El Niño tem 81% de chance de permanecer forte ou muito forte até março, com previsão de mais chuva no Sul",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "SAFRAS & MERCADO",
+      "fonte": "SANTA CATARINA EM PAUTA",
       "rotuloData": "ONTEM",
-      "publicadoEm": "2026-12-30T15:14:42+00:00",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVo5UV9FUUFOalVxX3RzM0FKUHNlbWRkNWRIVXFDR2F2bmotczdCNlNFM1dWdHlHRHFsSlRPVGQzSnFDZmxQRVRWVXJrb195cUpQdVBxbU1iTUlyRzI3MXc0aHdzOVNYbUJfSXl6ODRtNzF4SHZROF9SRk1zWEMwVnpXd2xUQnZUU1lwb1lmUDc3M0VfeDhOSDcwazJPMVlKUi1lSG9uM1VMRURVRnpqX3huT0d4ZnBZYVZLdVJaQ0JBUUFD?oc=5"
+      "publicadoEm": "2026-12-31T12:57:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZHFpdFByTmJOaS1WUTE1d2ZiMWt6eXVHU21Fa3hPSjRoUXV1M25jZEYxWk1NLUw3SWd3TkxlZ0ktNHFoZWhVZVhiX2JscUJET2VDOHA4ekE1Qm1rR2VIcVJFY0tELWJ1Um1Lbm9lQUN6TnJJeWUwbnFBc1hWaU05U3FyLXFvbDRMYWdCc1NFQ0ZaVlpsdHg3UHdmRTNlSjVKNnM2SUhWaXlYbE1kdVQ5ZFd0V0VtSmNCMTU3ZXMzclNGZ0pNWFhKNDJhZUczMTdBcmdxYlRLczdLYUoyREtUdWdLdE5DYW5sY1RZ?oc=5"
     },
     {
-      "titulo": "El Niño mantém previsão de chuva acima da média em MS até março de 2027",
+      "titulo": "Como El Niño interage com fenômenos climáticos no Brasil",
       "resumo": "Leia a matéria completa na fonte original.",
-      "fonte": "CAMPO GRANDE NEWS",
+      "fonte": "FOLHA DE S.PAULO",
       "rotuloData": "HOJE",
-      "publicadoEm": "2027-01-01T01:25:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFdqa2RsdkxVYmRtVzdiWU5hY3lrZWVkUHd2VlJ1VGtrWDN1UF93Wld1TjBLRUNhTTF4SmFkcHJKemRnZnNLSzBweHYwX29MNHNGYldzYVZBRDg5QnZPbFRYU2dRT2FQRDJKTllzOHczdklTaF8xYlN4OXRyZ0ZudTdiZGZUdzYxMmZLdU9GMEYtbFpKNmpWR2h2TUd2b0JuOUhFUDdzenIxaVd0UWJBSExsdFNfQ3hXUFFfVA?oc=5"
+      "publicadoEm": "2027-01-01T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa21NVVFxd3JqMlZ3Sm14ZDhCQkN2QmJnMklTRjMxOXY5SDl0UGdMcjFzWVdQbFNGNFNkOWRPalJWbkl0T2M2bG41U05yLVlMREdYYXRwT2dBcjNibG9aMGxBcWJDZDNFZ2Zuc3lac19nanN3N2pqa0ZDbzZHd25EZlFpRFlxMzlDd3NXZFpPXy03cXphczU2ZTNheGxLblBvdkgzUU1iVWplMzI2UGc?oc=5"
     }
   ],
   "chuva": {
     "cidade": "UBERLÂNDIA",
     "uf": "MG",
-    "valor": 26,
+    "valor": 12,
     "seta": "↑",
-    "status": "SOJA · MILHO · CANA"
+    "status": "ALERTA SECA"
   }
 }
